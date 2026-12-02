@@ -1,0 +1,5339 @@
+{
+  "source": "https://idesc.cali.gov.co/geovisor.php",
+  "map": "general",
+  "themes": [
+    "POT 2014",
+    "Unidades de Planificación Urbana",
+    "Expediente Municipal",
+    "Departamento Admin. Planeación",
+    "DAGMA",
+    "Secretaría de Bienestar Social",
+    "Secretaría de Cultura",
+    "Secretaría del Deporte y la Recreación",
+    "Secretaría de Desarrollo Económico",
+    "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+    "Secretaría de Educación",
+    "Secretaría de Gestión del Riesgo de Emergencias y Desastres",
+    "Secretaría de Infraestructura",
+    "Secretaría de Movilidad",
+    "Secretaría de Salud Pública",
+    "Secretaría de Seguridad y Justicia",
+    "Secretaría de Turismo",
+    "Secretaría de Vivienda Social y Hábitat",
+    "Unidad Adm. Esp. Servicios Públicos",
+    "Unidad Adm. Esp. Gestión Bienes Serv.",
+    "Catastro",
+    "Sistema Integ. Transporte Masivo MIO",
+    "Empresa de Desarrollo y Renovación Urbana",
+    "Licencias de espacio público",
+    "Marco Geoestadístico Nacional",
+    "Plan Estadístico Territorial",
+    "Cali en Cifras",
+    "Análisis movilidad motorizada 2015",
+    "Red de Control Geodésico",
+    "Microzonificación sísmica",
+    "Imágenes",
+    "Otras capas",
+    "Perímetros urbanos anteriores",
+    "Cartografía base",
+    "Cartografía de fondo"
+  ],
+  "layers": [
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Sistema Integrado Transporte Masivo",
+        "Troncales proyectadas SITM"
+      ],
+      "value": "Troncales_proyectadas_SITM",
+      "title": "Troncales proyectadas SITM"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Sistema Integrado Transporte Masivo",
+        "Terminales proyectadas"
+      ],
+      "value": "Terminales_proyectadas",
+      "title": "Terminales proyectadas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Jerarquizacion vial"
+      ],
+      "value": "Jerarquizacion_vial",
+      "title": "Jerarquizacion vial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Via ferrea"
+      ],
+      "value": "Via_ferrea",
+      "title": "Via ferrea"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Jerarquizacion de ciclorutas"
+      ],
+      "value": "Jerarquizacion_ciclorutas",
+      "title": "Jerarquizacion de ciclorutas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Area de reserva del corredor inter regional"
+      ],
+      "value": "Area_reserva_corredor_interregional",
+      "title": "Area de reserva del corredor inter regional"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Movilidad",
+        "Anillo perimetral propuesto"
+      ],
+      "value": "Anillo_perimetral_propuesto",
+      "title": "Anillo perimetral propuesto"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Hidrografia",
+        "Quebradas"
+      ],
+      "value": "Quebradas",
+      "title": "Quebradas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Hidrografia",
+        "Humedales"
+      ],
+      "value": "Humedales",
+      "title": "Humedales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Hidrografia",
+        "Rios"
+      ],
+      "value": "Rios",
+      "title": "Rios"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Límites politico administrativos",
+        "Perímetro urbano"
+      ],
+      "value": "Perimetro_urbano",
+      "title": "Perímetro urbano"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Vertices del perimetro urbano"
+      ],
+      "value": "Vertices_perimetro_urbano",
+      "title": "Vertices del perimetro urbano"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Curvas de nivel"
+      ],
+      "value": "Curvas_nivel",
+      "title": "Curvas de nivel"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Areas sustraidas de la reserva forestal"
+      ],
+      "value": "Areas_sustraidas_reserva_forestal",
+      "title": "Areas sustraidas de la reserva forestal"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Centros poblados"
+      ],
+      "value": "Centros_poblados",
+      "title": "Centros poblados"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Base clasificación del suelo",
+        "Mapa de pendientes"
+      ],
+      "value": "Mapa_pendientes",
+      "title": "Mapa de pendientes"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Cementerios"
+      ],
+      "value": "Cementerios",
+      "title": "Cementerios"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Abastecimiento de alimentos"
+      ],
+      "value": "Abastecimiento_alimentos",
+      "title": "Abastecimiento de alimentos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Administracion de justica y conviviencia"
+      ],
+      "value": "Administracion_justica_conviviencia",
+      "title": "Administracion de justica y conviviencia"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Atencion de fauna y flora"
+      ],
+      "value": "Atencion_fauna_flora",
+      "title": "Atencion de fauna y flora"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Deporte"
+      ],
+      "value": "Deporte",
+      "title": "Deporte"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Administracion publica"
+      ],
+      "value": "Administracion_publica",
+      "title": "Administracion publica"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos básicos",
+        "Seguridad ciudadana"
+      ],
+      "value": "Seguridad_ciudadana",
+      "title": "Seguridad ciudadana"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Bienestar social"
+      ],
+      "value": "Bienestar_social",
+      "title": "Bienestar social"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Culto"
+      ],
+      "value": "Culto",
+      "title": "Culto"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Cultura"
+      ],
+      "value": "Cultura",
+      "title": "Cultura"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Educacion"
+      ],
+      "value": "Educacion",
+      "title": "Educacion"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Recreacion"
+      ],
+      "value": "Recreacion",
+      "title": "Recreacion"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Urbanos colectivos",
+        "Salud"
+      ],
+      "value": "Salud",
+      "title": "Salud"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Equipamientos colectivos rurales"
+      ],
+      "value": "Equipamientos_colectivos_rurales",
+      "title": "Equipamientos colectivos rurales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Equipamientos de servicios rurales basicos"
+      ],
+      "value": "Equipamientos_servicios_rurales",
+      "title": "Equipamientos de servicios rurales basicos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Nodos de equipamientos rurales"
+      ],
+      "value": "Nodos_equipamientos_rurales",
+      "title": "Nodos de equipamientos rurales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Equipamientos de planes parciales del area de expansion urbana"
+      ],
+      "value": "Equipamientos_planes_parciales_expansion_urbana",
+      "title": "Equipamientos de planes parciales del area de expansion urbana"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Nodo de equipamientos urbanos"
+      ],
+      "value": "Nodo_equipamientos_urbanos",
+      "title": "Nodo de equipamientos urbanos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Areas priorizadas para el desarrollo de equipamientos"
+      ],
+      "value": "Areas_priorizadas_desarrollo_equipamientos",
+      "title": "Areas priorizadas para el desarrollo de equipamientos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Equipamientos",
+        "Permanencia de uso"
+      ],
+      "value": "Permanencia_uso",
+      "title": "Permanencia de uso"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Sitios con evidencias arqueologicas"
+      ],
+      "value": "Sitios_evidencias_arqueologicas",
+      "title": "Sitios con evidencias arqueologicas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Bienes de interes demolidos y alterados"
+      ],
+      "value": "Bienes_interes_demolidos_alterados",
+      "title": "Bienes de interes demolidos y alterados"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Areas de manejo especial"
+      ],
+      "value": "Areas_manejo_especial",
+      "title": "Areas de manejo especial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Areas con antecedentes arqueologicos"
+      ],
+      "value": "Areas_antecedentes_arqueologicos",
+      "title": "Areas con antecedentes arqueologicos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Casas de hacienda"
+      ],
+      "value": "Casas_hacienda",
+      "title": "Casas de hacienda"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Niveles de intervencion"
+      ],
+      "value": "Niveles_intervencion",
+      "title": "Niveles de intervencion"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Nivel 3 conservacion contextual"
+      ],
+      "value": "Nivel_3_conservacion_contextual",
+      "title": "Nivel 3 conservacion contextual"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Sectores urbanos de interes cultural"
+      ],
+      "value": "Sectores_urbanos_interes_cultural",
+      "title": "Sectores urbanos de interes cultural"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Patrimonio",
+        "Expectativa arqueologica"
+      ],
+      "value": "Expectativa_arqueologica",
+      "title": "Expectativa arqueologica"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Plantas de tratamiento de agua potable de la zona rural"
+      ],
+      "value": "Plantas_tratamiento_agua_potable_rural",
+      "title": "Plantas de tratamiento de agua potable de la zona rural"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Bocatomas"
+      ],
+      "value": "Bocatomas",
+      "title": "Bocatomas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Estaciones de bombeo acueducto"
+      ],
+      "value": "Estaciones_bombeo_acueducto",
+      "title": "Estaciones de bombeo acueducto"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Pozos profundos"
+      ],
+      "value": "Pozos_profundos",
+      "title": "Pozos profundos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Infraestructura de acueducto"
+      ],
+      "value": "Infraestructura_acueducto",
+      "title": "Infraestructura de acueducto"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Tanques"
+      ],
+      "value": "Tanques",
+      "title": "Tanques"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Planta de tratamiento de agua potable"
+      ],
+      "value": "Planta_tratamiento_agua_potable",
+      "title": "Planta de tratamiento de agua potable"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Acueducto",
+        "Sectores hidraulicos"
+      ],
+      "value": "Sectores_hidraulicos",
+      "title": "Sectores hidraulicos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Plantas de tratamiento de aguas residuales de la zona rural"
+      ],
+      "value": "Plantas_tratamiento_aguas_residuales_rural",
+      "title": "Plantas de tratamiento de aguas residuales de la zona rural"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Estaciones de bombeo alcantarillado"
+      ],
+      "value": "Estaciones_bombeo_alcantarillado",
+      "title": "Estaciones de bombeo alcantarillado"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Zonas de drenaje pluvial"
+      ],
+      "value": "Zonas_drenaje_pluvial",
+      "title": "Zonas de drenaje pluvial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Canales de drenaje pluvial"
+      ],
+      "value": "Canales_drenaje_pluvial",
+      "title": "Canales de drenaje pluvial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Tipo de tuberia"
+      ],
+      "value": "Tipo_tuberia",
+      "title": "Tipo de tuberia"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Tipo de alcantarillado"
+      ],
+      "value": "Tipo_alcantarillado",
+      "title": "Tipo de alcantarillado"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Areas tributarias"
+      ],
+      "value": "Areas_tributarias",
+      "title": "Areas tributarias"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Alcantarillado",
+        "Planta de tratamiento de aguas residuales"
+      ],
+      "value": "Planta_tratamiento_aguas_residuales",
+      "title": "Planta de tratamiento de aguas residuales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Residuos sólidos",
+        "Bodegas de reciclaje"
+      ],
+      "value": "Bodegas_reciclaje",
+      "title": "Bodegas de reciclaje"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Residuos sólidos",
+        "Centro de operaciones"
+      ],
+      "value": "Centro_operaciones",
+      "title": "Centro de operaciones"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Residuos sólidos",
+        "Infraestructura del plan de gestion integral de residuos solidos"
+      ],
+      "value": "Infraestructura_plan_gestion_integral_residuos_solidos",
+      "title": "Infraestructura del plan de gestion integral de residuos solidos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Residuos sólidos",
+        "Vertedero de Navarro"
+      ],
+      "value": "Vertedero_Navarro",
+      "title": "Vertedero de Navarro"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Energía eléctrica",
+        "Redes de energia electrica"
+      ],
+      "value": "Redes_energia_electrica",
+      "title": "Redes de energia electrica"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Energía eléctrica",
+        "Subestaciones electricas"
+      ],
+      "value": "Subestaciones_electricas",
+      "title": "Subestaciones electricas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Servicios públicos",
+        "Energía eléctrica",
+        "Zona de proteccion de lineas de alta tension"
+      ],
+      "value": "Zona_proteccion_lineas_alta_tension",
+      "title": "Zona de proteccion de lineas de alta tension"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Colinas y cerros"
+      ],
+      "value": "Colinas_cerros",
+      "title": "Colinas y cerros"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Reservas naturales privadas"
+      ],
+      "value": "Reservas_naturales_privadas",
+      "title": "Reservas naturales privadas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Nacimientos de agua"
+      ],
+      "value": "Nacimientos_agua",
+      "title": "Nacimientos de agua"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Zona con funcion amortiguadora PNN Farallones"
+      ],
+      "value": "Zona_funcion_amortiguadora_PNN_Farallones",
+      "title": "Zona con funcion amortiguadora PNN Farallones"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Alturas de valor paisajistico y ambiental"
+      ],
+      "value": "Alturas_valor_paisajistico_ambiental",
+      "title": "Alturas de valor paisajistico y ambiental"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Curvas de nivel de proteccion de cimas"
+      ],
+      "value": "Curvas_nivel_proteccion_cimas",
+      "title": "Curvas de nivel de proteccion de cimas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Corredores ambientales"
+      ],
+      "value": "Corredores_ambientales",
+      "title": "Corredores ambientales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Areas forestales protectoras AFP del recurso hidrico"
+      ],
+      "value": "Areas_forestales_protectoras_AFP_recurso_hidrico",
+      "title": "Areas forestales protectoras AFP del recurso hidrico"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Cinturones ecologicos"
+      ],
+      "value": "Cinturones_ecologicos",
+      "title": "Cinturones ecologicos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Poligonos prioritarios para declaratoria del SIMAP"
+      ],
+      "value": "Poligonos_prioritarios_declaratoria_SIMAP",
+      "title": "Poligonos prioritarios para declaratoria del SIMAP"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Zona ambiental del Rio Cauca"
+      ],
+      "value": "Zona_ambiental_Rio_Cauca",
+      "title": "Zona ambiental del Rio Cauca"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Zonificación ambiental RED río Lili"
+      ],
+      "value": "Zonificacion_ambiental_RED",
+      "title": "Zonificación ambiental RED río Lili"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "PNN Farallones de Cali - Zonificación de manejo"
+      ],
+      "value": "amb_ap_zonificacion_manejo_pnn_farallones",
+      "title": "PNN Farallones de Cali - Zonificación de manejo"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Areas protegidas"
+      ],
+      "value": "Areas_protegidas",
+      "title": "Areas protegidas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Suelos de proteccion forestal"
+      ],
+      "value": "Suelos_proteccion_forestal",
+      "title": "Suelos de proteccion forestal"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Suelos de proteccion forestal"
+      ],
+      "value": "Suelos_proteccion_forestal2",
+      "title": "Suelos de proteccion forestal"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Bosques y guaduales actuales"
+      ],
+      "value": "Bosques_guaduales_actuales",
+      "title": "Bosques y guaduales actuales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Ecoparques"
+      ],
+      "value": "Ecoparques",
+      "title": "Ecoparques"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Areas de conservacion por iniciativas privadas y publicas"
+      ],
+      "value": "Areas_conservacion_iniciativas_privadas_publicas",
+      "title": "Areas de conservacion por iniciativas privadas y publicas"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Conflicto de uso del suelo"
+      ],
+      "value": "Conflicto_uso_suelo",
+      "title": "Conflicto de uso del suelo"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Vulnerabilidad de acuiferos"
+      ],
+      "value": "Vulnerabilidad_acuiferos",
+      "title": "Vulnerabilidad de acuiferos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Estructura ecológica municipal",
+        "Zonas de recarga y descarga acuifero"
+      ],
+      "value": "Zonas_recarga_descarga_acuifero",
+      "title": "Zonas de recarga y descarga acuifero"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Zonas de desbordamiento Tr 50 anos"
+      ],
+      "value": "Zonas_desbordamiento_Tr50_anos",
+      "title": "Zonas de desbordamiento Tr 50 anos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Tramos de desborde"
+      ],
+      "value": "Tramos_desborde",
+      "title": "Tramos de desborde"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Diques"
+      ],
+      "value": "Diques",
+      "title": "Diques"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Inundacion pluvial"
+      ],
+      "value": "Inundacion_pluvial",
+      "title": "Inundacion pluvial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Inundacion fluvial"
+      ],
+      "value": "Inundacion_fluvial",
+      "title": "Inundacion fluvial"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Areas susceptibles a licuacion y corrimiento lateral"
+      ],
+      "value": "Areas_susceptibles_licuacion_corrimiento_lateral",
+      "title": "Areas susceptibles a licuacion y corrimiento lateral"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Lagunas y pondajes propuestos"
+      ],
+      "value": "Lagunas_pondajes_propuestos",
+      "title": "Lagunas y pondajes propuestos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Riesgo y amenaza por movimientos en masa"
+      ],
+      "value": "Riesgo_amenaza_movimientos_masa",
+      "title": "Riesgo y amenaza por movimientos en masa"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Corredores estrategicos"
+      ],
+      "value": "Corredores_estrategicos",
+      "title": "Corredores estrategicos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Corredores urbanos"
+      ],
+      "value": "Corredores_urbanos",
+      "title": "Corredores urbanos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Corredores zonales"
+      ],
+      "value": "Corredores_zonales",
+      "title": "Corredores zonales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Areas para evaluacion del proceso de mejoramiento integral"
+      ],
+      "value": "Areas_evaluacion_proceso_mejoramiento_integral",
+      "title": "Areas para evaluacion del proceso de mejoramiento integral"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Areas generadoras de plusvalia"
+      ],
+      "value": "Areas_generadoras_plusvalia",
+      "title": "Areas generadoras de plusvalia"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Vocacion de las centralidades"
+      ],
+      "value": "Vocacion_centralidades",
+      "title": "Vocacion de las centralidades"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Planes Parciales"
+      ],
+      "value": "pdt_ppa_delimitacion_planes_parciales_estado",
+      "title": "Planes Parciales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Areas para localizacion de viviendas de interes social y prioritario"
+      ],
+      "value": "Areas_localizacion_viviendas_interes_social_prioritario",
+      "title": "Areas para localizacion de viviendas de interes social y prioritario"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Areas de actividadUso del suelo,Usos del Suelo,Uso suelo"
+      ],
+      "value": "Areas_actividad",
+      "title": "Areas de actividadUso del suelo,Usos del Suelo,Uso suelo"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Tratamientos urbanisticos"
+      ],
+      "value": "Tratamientos_urbanisticos",
+      "title": "Tratamientos urbanisticos"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Unidades de planificacion urbana"
+      ],
+      "value": "Unidades_planificacion_urbana",
+      "title": "Unidades de planificacion urbana"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Edificabilidad indice de construccion base"
+      ],
+      "value": "Edificabilidad_indice_construccion_base",
+      "title": "Edificabilidad indice de construccion base"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Edificabilidad indice de construccion adicional"
+      ],
+      "value": "Edificabilidad_indice_construccion_adicional",
+      "title": "Edificabilidad indice de construccion adicional"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Edificabilidad"
+      ],
+      "value": "Edificabilidad",
+      "title": "Edificabilidad"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma urbana",
+        "Superficies limitadoras de obstáculosCono,Cono de aproximación,Cono de aproximación de la base aérea,Base aérea"
+      ],
+      "value": "Superficies_limitadoras_obstaculos",
+      "title": "Superficies limitadoras de obstáculosCono,Cono de aproximación,Cono de aproximación de la base aérea,Base aérea"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Espacio público",
+        "Espacio publico propuesto"
+      ],
+      "value": "Espacio_publico_propuesto",
+      "title": "Espacio publico propuesto"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Espacio público",
+        "Areas priorizadas para intervencion con proyectos de espacio publico"
+      ],
+      "value": "Areas_priorizadas_intervencion_proyectos_espacio_publico",
+      "title": "Areas priorizadas para intervencion con proyectos de espacio publico"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Titulos mineros"
+      ],
+      "value": "Titulos_mineros",
+      "title": "Titulos mineros"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Reserva de recursos naturales temporales"
+      ],
+      "value": "Reserva_recursos_naturales_temporales",
+      "title": "Reserva de recursos naturales temporales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Area de cesion del suelo suburbano Chipichape"
+      ],
+      "value": "Area_cesion_suelo_suburbano_Chipichape",
+      "title": "Area de cesion del suelo suburbano Chipichape"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Planes zonales rurales"
+      ],
+      "value": "Planes_zonales_rurales",
+      "title": "Planes zonales rurales"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Suelo de proteccion agricola"
+      ],
+      "value": "Suelo_proteccion_agricola",
+      "title": "Suelo de proteccion agricola"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Unidades de planificacion rural"
+      ],
+      "value": "Unidades_planificacion_rural",
+      "title": "Unidades de planificacion rural"
+    },
+    {
+      "path": [
+        "POT 2014",
+        "Norma rural",
+        "Areas de manejo rural"
+      ],
+      "value": "Areas_manejo_rural",
+      "title": "Areas de manejo rural"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Proyectos integrales",
+        "Proyectos integrales"
+      ],
+      "value": "Proyectos_integrales",
+      "title": "Proyectos integrales"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Proyectos integrales",
+        "Intervenciones"
+      ],
+      "value": "Intervenciones",
+      "title": "Intervenciones"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Proyectos integrales",
+        "Intervenciones_"
+      ],
+      "value": "Intervenciones_linea",
+      "title": "Intervenciones_"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Silvicultura urbana - siembra"
+      ],
+      "value": "Silvicultura_urbana_siembra",
+      "title": "Silvicultura urbana - siembra"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Silvicultura urbana - reemplazo"
+      ],
+      "value": "Silvicultura_urbana_reemplazo",
+      "title": "Silvicultura urbana - reemplazo"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Señalización turística y cultural - monumentos"
+      ],
+      "value": "Senalizacion_turistica_cultural_monumentos",
+      "title": "Señalización turística y cultural - monumentos"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Señalización turística y cultural - calles"
+      ],
+      "value": "Senalizacion_turistica_cultural_calles",
+      "title": "Señalización turística y cultural - calles"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Señalización turística y cultural - barrios"
+      ],
+      "value": "Senalizacion_turistica_cultural_barrios",
+      "title": "Señalización turística y cultural - barrios"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Mejoramiento de la seguridad ciudadana"
+      ],
+      "value": "Mejoramiento_seguridad_ciudadana",
+      "title": "Mejoramiento de la seguridad ciudadana"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Monitoreo y/o control de residuos sólidos"
+      ],
+      "value": "Monitoreo_y_o_control_residuos_solidos",
+      "title": "Monitoreo y/o control de residuos sólidos"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Control a la publicidad exterior"
+      ],
+      "value": "Control_publicidad_exterior",
+      "title": "Control a la publicidad exterior"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Control a la ocupación del espacio público"
+      ],
+      "value": "Control_ocupacion_espacio_publico",
+      "title": "Control a la ocupación del espacio público"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Control a las construcciones en sectores urbanos"
+      ],
+      "value": "Control_construcciones_sectores_urbanos",
+      "title": "Control a las construcciones en sectores urbanos"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Control de usos del suelo"
+      ],
+      "value": "Control_usos_suelo",
+      "title": "Control de usos del suelo"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Recuperación y mantenimiento de patrimonio - casas"
+      ],
+      "value": "Recuperacion_mantenimiento_patrimonio_casas",
+      "title": "Recuperación y mantenimiento de patrimonio - casas"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Recuperación y mantenimiento de patrimonio - barrios"
+      ],
+      "value": "Recuperacion_mantenimiento_patrimonio_barrios",
+      "title": "Recuperación y mantenimiento de patrimonio - barrios"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Reposición de redes de servicios públicos e infraestructura vial"
+      ],
+      "value": "Reposicion_redes_servicios_publicos_infraestructura_vial",
+      "title": "Reposición de redes de servicios públicos e infraestructura vial"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Estacionamiento regulado"
+      ],
+      "value": "Estacionamiento_regulado",
+      "title": "Estacionamiento regulado"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Consolidación de borde urbano"
+      ],
+      "value": "Consolidacion_borde_urbano",
+      "title": "Consolidación de borde urbano"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Consolidación y regularización de sectores"
+      ],
+      "value": "Consolidacion_regularizacion_sectores",
+      "title": "Consolidación y regularización de sectores"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Programas",
+        "Descontaminación y recuperación de canales de drenaje pluvial"
+      ],
+      "value": "Descontaminacion_recuperacion_canales_drenaje_pluvial",
+      "title": "Descontaminación y recuperación de canales de drenaje pluvial"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Norma asociada",
+        "Norma asociada"
+      ],
+      "value": "Norma_asociada",
+      "title": "Norma asociada"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU adoptadas",
+        "Otras disposiciones",
+        "Restriccion alturas MIO Cable"
+      ],
+      "value": "Restriccion_alturas_MIO_Cable",
+      "title": "Restriccion alturas MIO Cable"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Proyectos integrales",
+        "Proyectos integrales (Formulada)"
+      ],
+      "value": "Proyectos_integrales_form",
+      "title": "Proyectos integrales (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Proyectos integrales",
+        "Intervenciones (Formulada)"
+      ],
+      "value": "Intervenciones_form",
+      "title": "Intervenciones (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Silvicultura urbana - siembra (Formulada)"
+      ],
+      "value": "Silvicultura_urbana_siembra_form",
+      "title": "Silvicultura urbana - siembra (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Silvicultura urbana - reemplazo (Formulada)"
+      ],
+      "value": "Silvicultura_urbana_reemplazo_form",
+      "title": "Silvicultura urbana - reemplazo (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Señalización turística y cultural - monumentos (Formulada)"
+      ],
+      "value": "Senalizacion_turistica_cultural_monumentos_form",
+      "title": "Señalización turística y cultural - monumentos (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Señalización turística y cultural - calles (Formulada)"
+      ],
+      "value": "Senalizacion_turistica_cultural_calles_form",
+      "title": "Señalización turística y cultural - calles (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Señalización turística y cultural - barrios (Formulada)"
+      ],
+      "value": "Senalizacion_turistica_cultural_barrios_form",
+      "title": "Señalización turística y cultural - barrios (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Cambio de sentidos viales (Formulada)"
+      ],
+      "value": "Cambio_sentidos_viales_form",
+      "title": "Cambio de sentidos viales (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Mejoramiento de la seguridad ciudadana (Formulada)"
+      ],
+      "value": "Mejoramiento_seguridad_ciudadana_form",
+      "title": "Mejoramiento de la seguridad ciudadana (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Control a la publicidad exterior (Formulada)"
+      ],
+      "value": "Control_publicidad_exterior_form",
+      "title": "Control a la publicidad exterior (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Control a la ocupación del espacio público (Formulada)"
+      ],
+      "value": "Control_ocupacion_espacio_publico_form",
+      "title": "Control a la ocupación del espacio público (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Control a las construcciones en sectores urbanos (Formulada)"
+      ],
+      "value": "Control_construcciones_sectores_urbanos_form",
+      "title": "Control a las construcciones en sectores urbanos (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Control de usos del suelo (Formulada)"
+      ],
+      "value": "Control_usos_suelo_form",
+      "title": "Control de usos del suelo (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Reposición de redes de servicios públicos e infraestructura vial (Formulada)"
+      ],
+      "value": "Reposicion_redes_servicios_publicos_infraestructura_vial_form",
+      "title": "Reposición de redes de servicios públicos e infraestructura vial (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Estacionamiento regulado (Formulada)"
+      ],
+      "value": "Estacionamiento_regulado_form",
+      "title": "Estacionamiento regulado (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Consolidación de borde urbano (Formulada)"
+      ],
+      "value": "Consolidacion_borde_urbano_form",
+      "title": "Consolidación de borde urbano (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Consolidación y regularización de sectores (Formulada)"
+      ],
+      "value": "Consolidacion_regularizacion_sectores_form",
+      "title": "Consolidación y regularización de sectores (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Descontaminación y recuperación de canales de drenaje pluvial (Formulada)"
+      ],
+      "value": "Descontaminacion_recuperacion_canales_drenaje_pluvial_form",
+      "title": "Descontaminación y recuperación de canales de drenaje pluvial (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Cambio sentidos viales vías (Formulada)"
+      ],
+      "value": "Cambio_sentidos_viales_vias_form",
+      "title": "Cambio sentidos viales vías (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Control a la ocupación del espacio público líneas (Formulada)"
+      ],
+      "value": "Control_ocupacion_espacio_publico_lineas_form",
+      "title": "Control a la ocupación del espacio público líneas (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Entorno seguro de cruces (Formulada)"
+      ],
+      "value": "Entorno_seguro_cruces_form",
+      "title": "Entorno seguro de cruces (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Gestión de control residuos punto (Formulada)"
+      ],
+      "value": "Gestion_control_residuos_punto_form",
+      "title": "Gestión de control residuos punto (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Mejoramiento recuperación patrimonio casas (Formulada)"
+      ],
+      "value": "Mejoramiento_recuperacion_patrimonio_casas_form",
+      "title": "Mejoramiento recuperación patrimonio casas (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Solución cruces viales (Formulada)"
+      ],
+      "value": "Solucion_cruces_viales_form",
+      "title": "Solución cruces viales (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Reposición de redes de servicios públicos e infraestructura vial vías (Formulada)"
+      ],
+      "value": "Reposicion_redes_servicios_publicos_infraestructura_vial_vias_form",
+      "title": "Reposición de redes de servicios públicos e infraestructura vial vías (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Conectividad vial (Formulada)"
+      ],
+      "value": "Conectividad_vial_form",
+      "title": "Conectividad vial (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Estacionamiento regulado carga (Formulada)"
+      ],
+      "value": "Estacionamiento_regulado_carga_form",
+      "title": "Estacionamiento regulado carga (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Entorno seguro movilidad (Formulada)"
+      ],
+      "value": "Entorno_seguro_movilidad_form",
+      "title": "Entorno seguro movilidad (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Gestión control de residuos sólidos (Formulada)"
+      ],
+      "value": "Gestion_control_residuos_solidos_form",
+      "title": "Gestión control de residuos sólidos (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Recuperación elementos ambientales (Formulada)"
+      ],
+      "value": "Recuperacion_elementos_ambientales_form",
+      "title": "Recuperación elementos ambientales (Formulada)"
+    },
+    {
+      "path": [
+        "Unidades de Planificación Urbana",
+        "UPU formuladas",
+        "Programas",
+        "Titulación predial (Formulada)"
+      ],
+      "value": "Titulacion_predial_form",
+      "title": "Titulación predial (Formulada)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Riesgo y amenaza no mitigables por movimiento en masa"
+      ],
+      "value": "Riesgo_amenaza_no_mitigables_por_movimiento_masa",
+      "title": "Riesgo y amenaza no mitigables por movimiento en masa"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Zona de amenaza no mitigable por inundación"
+      ],
+      "value": "Zona_amenaza_no_mitigable_por_inundacion",
+      "title": "Zona de amenaza no mitigable por inundación"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Amenaza no mitigable por inundación pluvial"
+      ],
+      "value": "Amenaza_no_mitigable_por_inundacion_pluvial",
+      "title": "Amenaza no mitigable por inundación pluvial"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Zona de drenaje evaluada"
+      ],
+      "value": "Zona_drenaje_evaluada",
+      "title": "Zona de drenaje evaluada"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Amenaza por inundacion pluvial"
+      ],
+      "value": "Amenaza_por_inundacion_pluvial",
+      "title": "Amenaza por inundacion pluvial"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Áreas de interés por inundación pluvial"
+      ],
+      "value": "Areas_interes_por_inundacion_pluvial",
+      "title": "Áreas de interés por inundación pluvial"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Zona de inundación evaluada"
+      ],
+      "value": "Zona_inundacion_evaluada",
+      "title": "Zona de inundación evaluada"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Amenaza por inundación fluvial"
+      ],
+      "value": "Amenaza_por_inundacion_fluvial",
+      "title": "Amenaza por inundación fluvial"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Amenazas y riesgos",
+        "Área de interés evaluación de amenaza por inundación del río Cauca"
+      ],
+      "value": "Area_interes_evaluacion_amenaza_por_inundacion_rio_Cauca",
+      "title": "Área de interés evaluación de amenaza por inundación del río Cauca"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Número de árboles por comuna"
+      ],
+      "value": "Numero_arboles_por_comuna",
+      "title": "Número de árboles por comuna"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Cobertura arbórea en Estructura Ecológica Principal (EEP) - Estructura Ecológica Complementaria (EEC)"
+      ],
+      "value": "Cobertura_arborea_EEP_EEC",
+      "title": "Cobertura arbórea en Estructura Ecológica Principal (EEP) - Estructura Ecológica Complementaria (EEC)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Número de árboles por habitante"
+      ],
+      "value": "Numero_arboles_por_habitante",
+      "title": "Número de árboles por habitante"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Ruido en semana en horario diurno 2015 - NPS (dbA)"
+      ],
+      "value": "Ruido_semana_diurno",
+      "title": "Ruido en semana en horario diurno 2015 - NPS (dbA)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Ruido en semana en horario nocturno 2015 - NPS (dbA)"
+      ],
+      "value": "Ruido_semana_nocturno",
+      "title": "Ruido en semana en horario nocturno 2015 - NPS (dbA)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Ruido en fin de semana en horario diurno 2015 - NPS (dbA)"
+      ],
+      "value": "Ruido_fin_semana_diurno",
+      "title": "Ruido en fin de semana en horario diurno 2015 - NPS (dbA)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Sostenibilidad",
+        "Ruido en fin de semana en horario nocturno 2015 - NPS (dbA)"
+      ],
+      "value": "Ruido_fin_semana_nocturno",
+      "title": "Ruido en fin de semana en horario nocturno 2015 - NPS (dbA)"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Estructura_ecologica_principal",
+        "Límite Parque Natural Nacional Farallones (PNNF) de Cali"
+      ],
+      "value": "Limite_PNNF",
+      "title": "Límite Parque Natural Nacional Farallones (PNNF) de Cali"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Ambiental",
+        "Estructura_ecologica_principal",
+        "Tipo de bosque en el PNNF"
+      ],
+      "value": "Tipo_bosque_PNNF",
+      "title": "Tipo de bosque en el PNNF"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Servicios públicos",
+        "Residuos sólidos",
+        "Vertedero de Navarro"
+      ],
+      "value": "Vertedero_Navarro",
+      "title": "Vertedero de Navarro"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Servicios públicos",
+        "Aguas residuales y drenaje pluvial",
+        "Área por tipo de alcantarillado"
+      ],
+      "value": "Area_por_tipo_alcantarillado",
+      "title": "Área por tipo de alcantarillado"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Socioeconómico",
+        "Análisis Cámara de Comercio de Cali 2016"
+      ],
+      "value": "Analisis_camara_comercio_2016",
+      "title": "Análisis Cámara de Comercio de Cali 2016"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Socioeconómico",
+        "Licencias de construcción"
+      ],
+      "value": "Licencias_construccion",
+      "title": "Licencias de construcción"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Socioeconómico",
+        "Liquidación mayor edificabilidad"
+      ],
+      "value": "Liquidacion_mayor_edificabilidad",
+      "title": "Liquidación mayor edificabilidad"
+    },
+    {
+      "path": [
+        "Expediente Municipal",
+        "Socioeconómico",
+        "Aportes por edificabilidad"
+      ],
+      "value": "Aportes_por_edificabilidad",
+      "title": "Aportes por edificabilidad"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Delineación urbana",
+        "Esquemas Básicos"
+      ],
+      "value": "epou_dur_esquemas_basicos",
+      "title": "Esquemas Básicos"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Aprovechamiento Económico – Actividades Deportivas en Vía"
+      ],
+      "value": "epou_epu_aec_actividades_deportivas_via",
+      "title": "Aprovechamiento Económico – Actividades Deportivas en Vía"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Aprovechamiento Económico – Eventos, Extensión de Uso y Obra"
+      ],
+      "value": "epou_epu_aec_eventos_ext_uso_obra",
+      "title": "Aprovechamiento Económico – Eventos, Extensión de Uso y Obra"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Aprovechamiento Económico – Publicidad en Mobiliario Urbano"
+      ],
+      "value": "epou_epu_aec_mobiliario_urbano_mupis",
+      "title": "Aprovechamiento Económico – Publicidad en Mobiliario Urbano"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Observatorio – Espacio Público Efectivo"
+      ],
+      "value": "epou_epu_espacio_publico_efectivo",
+      "title": "Observatorio – Espacio Público Efectivo"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Mobiliario urbano"
+      ],
+      "value": "epou_epu_mobiliario_urbano",
+      "title": "Mobiliario urbano"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Diseños del Taller de Espacio Público - Especiales"
+      ],
+      "value": "epou_epu_proyectos_tep_especiales",
+      "title": "Diseños del Taller de Espacio Público - Especiales"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Diseños del Taller de Espacio Público - POAI"
+      ],
+      "value": "epou_epu_proyectos_tep_poai",
+      "title": "Diseños del Taller de Espacio Público - POAI"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Diseños del Taller de Espacio Público - Urbanismo táctico"
+      ],
+      "value": "epou_epu_proyectos_tep_urbanismo_tactico",
+      "title": "Diseños del Taller de Espacio Público - Urbanismo táctico"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Diseños del Taller de Espacio Público - Viabilidad Proceso Social"
+      ],
+      "value": "epou_epu_proyectos_tep_viabilidad_social",
+      "title": "Diseños del Taller de Espacio Público - Viabilidad Proceso Social"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Espacio público",
+        "Diseños del Taller de Espacio Público - Viabilidad Técnica"
+      ],
+      "value": "epou_epu_proyectos_tep_viabilidad_tecnica",
+      "title": "Diseños del Taller de Espacio Público - Viabilidad Técnica"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Espacio Público y Orden. Urbanístico",
+        "Publicidad exterior visual",
+        "Vallas publicitarias"
+      ],
+      "value": "epou_pev_vallas_publicitarias",
+      "title": "Vallas publicitarias"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Estratificación",
+        "Estrato urbano y expansión"
+      ],
+      "value": "pdt_est_estrato_urbano_expansion",
+      "title": "Estrato urbano y expansión"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Estratificación",
+        "Estrato rural"
+      ],
+      "value": "pdt_est_estrato_rural",
+      "title": "Estrato rural"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Nomenclatura",
+        "Cruces de ejes viales"
+      ],
+      "value": "cruces_ejes_viales",
+      "title": "Cruces de ejes viales"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Nomenclatura",
+        "Nomenclatura domiciliaria"
+      ],
+      "value": "pdt_nmc_nomenclatura_domiciliaria",
+      "title": "Nomenclatura domiciliaria"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Nomenclatura",
+        "Nomenclatura vial"
+      ],
+      "value": "pdt_nmc_nomenclatura_vial",
+      "title": "Nomenclatura vial"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Nomenclatura",
+        "Sectores geográficos"
+      ],
+      "value": "pdt_nmc_sectores_geograficos",
+      "title": "Sectores geográficos"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Participación Ciudadana",
+        "Diagnóstico Participativo POT - Poblaciones"
+      ],
+      "value": "pdt_pci_diag_partic_pot_poblaciones",
+      "title": "Diagnóstico Participativo POT - Poblaciones"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Participación Ciudadana",
+        "Diagnóstico Participativo POT"
+      ],
+      "value": "pdt_pci_diag_partic_pot",
+      "title": "Diagnóstico Participativo POT"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(MTRS) Aprovechamiento - Bodegas de Reciclaje"
+      ],
+      "value": "pgirs_mtrs_apr_bodegas_reciclaje",
+      "title": "(MTRS) Aprovechamiento - Bodegas de Reciclaje"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(MTRS) Disposición Final - Navarro (Post Clausura)"
+      ],
+      "value": "pgirs_mtrs_dif_navarro",
+      "title": "(MTRS) Disposición Final - Navarro (Post Clausura)"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(MTRS) Disposición Final - Relleno Sanitario"
+      ],
+      "value": "pgirs_mtrs_dif_relleno_sanitario",
+      "title": "(MTRS) Disposición Final - Relleno Sanitario"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(MTRS) Tratamiento - Parque Ambiental Tecnológico"
+      ],
+      "value": "pgirs_mtrs_trm_parque_amb_tecnologico",
+      "title": "(MTRS) Tratamiento - Parque Ambiental Tecnológico"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Barrido y Limpieza - Áreas Públicas"
+      ],
+      "value": "pgirs_pspa_bl_areas_publicas",
+      "title": "(PSPA) Barrido y Limpieza - Áreas Públicas"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Limpieza Manual - Áreas Públicas"
+      ],
+      "value": "pgirs_pspa_bl_areas_publicas_limpieza_manual",
+      "title": "(PSPA) Limpieza Manual - Áreas Públicas"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Barrido y Limpieza - Cestas"
+      ],
+      "value": "pgirs_pspa_bl_cestas",
+      "title": "(PSPA) Barrido y Limpieza - Cestas"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Barrido y Limpieza - Puentes Peatonales"
+      ],
+      "value": "pgirs_pspa_bl_puentes_peatonales",
+      "title": "(PSPA) Barrido y Limpieza - Puentes Peatonales"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Barrido y Limpieza - Vías"
+      ],
+      "value": "pgirs_pspa_bl_vias",
+      "title": "(PSPA) Barrido y Limpieza - Vías"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Corte Césped y Poda Árboles - Censo Arbóreo DAGMA"
+      ],
+      "value": "pgirs_pspa_ccpa_censo_arboreo_dagma",
+      "title": "(PSPA) Corte Césped y Poda Árboles - Censo Arbóreo DAGMA"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Corte Césped y Poda Árboles - Zonas Verdes Objeto Corte Césped"
+      ],
+      "value": "pgirs_pspa_ccpa_zonas_verdes_objeto_corte_cesped",
+      "title": "(PSPA) Corte Césped y Poda Árboles - Zonas Verdes Objeto Corte Césped"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Lavado Áreas Públicas - Zonas Objeto Lavado"
+      ],
+      "value": "pgirs_pspa_lap_inventario_zonas_objeto_lavado",
+      "title": "(PSPA) Lavado Áreas Públicas - Zonas Objeto Lavado"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Recolección - Puntos de Disposición Inadecuada de Residuos"
+      ],
+      "value": "pgirs_pspa_rtt_rec_disposicion_inadecuada_residuos",
+      "title": "(PSPA) Recolección - Puntos de Disposición Inadecuada de Residuos"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Recolección - Puntos de Almacenamiento Colectivo Rural"
+      ],
+      "value": "pgirs_pspa_rtt_rec_punto_almacenamiento_colectivo_rural",
+      "title": "(PSPA) Recolección - Puntos de Almacenamiento Colectivo Rural"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "PGIRS",
+        "(PSPA) Transporte - Centros Operativos"
+      ],
+      "value": "pgirs_pspa_rtt_tpe_centros_operativos",
+      "title": "(PSPA) Transporte - Centros Operativos"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Plan Maestro de Espacio Público",
+        "Encuentro ciudadano y recreación"
+      ],
+      "value": "pdt_pmep_encuentro",
+      "title": "Encuentro ciudadano y recreación"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Plan Maestro de Espacio Público",
+        "Movilidad andenes"
+      ],
+      "value": "pdt_pmep_movilidad_andenes",
+      "title": "Movilidad andenes"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Plan Maestro de Espacio Público",
+        "Movilidad SITM"
+      ],
+      "value": "pdt_pmep_movilidad_sitm",
+      "title": "Movilidad SITM"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Plan Maestro de Espacio Público",
+        "Valor ambiental"
+      ],
+      "value": "pdt_pmep_valor_ambiental",
+      "title": "Valor ambiental"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planes Parciales",
+        "Unidades Urbanísticas"
+      ],
+      "value": "pdt_ppa_delimitacion_unidades_urbanisticas",
+      "title": "Unidades Urbanísticas"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planes Parciales",
+        "Planteamiento Urbanístico"
+      ],
+      "value": "pdt_ppa_planteamiento_urbanistico_elemento",
+      "title": "Planteamiento Urbanístico"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planes Parciales",
+        "Áreas de Actividad"
+      ],
+      "value": "pdt_ppa_planteamiento_urbanistico_actividad",
+      "title": "Áreas de Actividad"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planes Parciales",
+        "Planes Parciales"
+      ],
+      "value": "pdt_ppa_delimitacion_planes_parciales_estado",
+      "title": "Planes Parciales"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planoteca",
+        "Tipologías documentales"
+      ],
+      "value": "pdt_pla_tipologias_documentales",
+      "title": "Tipologías documentales"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planoteca",
+        "Grilla referencia"
+      ],
+      "value": "pdt_pla_grilla_rerefencia",
+      "title": "Grilla referencia"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Planoteca",
+        "Tipologías documentales - Predios"
+      ],
+      "value": "pdt_pla_tipologias_documentales_predios",
+      "title": "Tipologías documentales - Predios"
+    },
+    {
+      "path": [
+        "Departamento Admin. Planeación",
+        "Planificación del Territorio",
+        "Movilidad",
+        "Zonas de estacionamiento regulado"
+      ],
+      "value": "pdt_mov_zonas_estacionamiento_regulado",
+      "title": "Zonas de estacionamiento regulado"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Catastro",
+        "Áreas Catastrales",
+        "Predios de Conservación en Cali"
+      ],
+      "value": "cat_aca_predios_conservacion",
+      "title": "Predios de Conservación en Cali"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Catastro",
+        "Áreas Catastrales",
+        "Predios PSA"
+      ],
+      "value": "cat_aca_predios_psa",
+      "title": "Predios PSA"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Cobertura y Uso del Suelo",
+        "Áreas de Cobertura del Suelo",
+        "Ecoparques"
+      ],
+      "value": "Ecoparques",
+      "title": "Ecoparques"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Cobertura y Uso del Suelo",
+        "Áreas de Cobertura del Suelo",
+        "Areas forestales protectoras AFP del recurso hidrico"
+      ],
+      "value": "Areas_forestales_protectoras_AFP_recurso_hidrico",
+      "title": "Areas forestales protectoras AFP del recurso hidrico"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Cobertura y Uso del Suelo",
+        "Áreas de Cobertura del Suelo",
+        "PSA Zonificación"
+      ],
+      "value": "cus_acs_psa_zonificacion",
+      "title": "PSA Zonificación"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Cobertura y Uso del Suelo",
+        "Vegetación Individual",
+        "Censo arbóreo"
+      ],
+      "value": "cus_vin_censo_arboreo",
+      "title": "Censo arbóreo"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Ecourbanismo",
+        "Zonas Verdes",
+        "Adopción de Zonas Verdes"
+      ],
+      "value": "eco_zv_adopciones",
+      "title": "Adopción de Zonas Verdes"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Hidrografía",
+        "Plan de Manejo Ambiental del Acuífero",
+        "Zona Recarga Prioritaria"
+      ],
+      "value": "hid_pmaa_zona_recarga_prioritaria",
+      "title": "Zona Recarga Prioritaria"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Hidrografía",
+        "Superficial",
+        "Humedales de la Zona Urbana de Cali"
+      ],
+      "value": "hid_sup_humedales_urbanos",
+      "title": "Humedales de la Zona Urbana de Cali"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Hidrografía",
+        "Superficial",
+        "Nacimientos de agua"
+      ],
+      "value": "Nacimientos_agua",
+      "title": "Nacimientos de agua"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Hidrografía",
+        "Superficial",
+        "Quebradas"
+      ],
+      "value": "Quebradas",
+      "title": "Quebradas"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Islas de calor",
+        "NDVI - Indice de Vegetacion Diferencial Normalizado"
+      ],
+      "value": "NDVI",
+      "title": "NDVI - Indice de Vegetacion Diferencial Normalizado"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Islas de calor",
+        "NDBI - Indice de Areas Construidas Diferencial Normalizado"
+      ],
+      "value": "NDBI",
+      "title": "NDBI - Indice de Areas Construidas Diferencial Normalizado"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Islas de calor",
+        "NDWI - Indice de Agua Diferencial Normalizado"
+      ],
+      "value": "NDWI",
+      "title": "NDWI - Indice de Agua Diferencial Normalizado"
+    },
+    {
+      "path": [
+        "DAGMA",
+        "Islas de calor",
+        "Temperatura Superficial C°"
+      ],
+      "value": "TS",
+      "title": "Temperatura Superficial C°"
+    },
+    {
+      "path": [
+        "Secretaría de Bienestar Social",
+        "Oferta Atención Primera Infancia",
+        "Servicios Atención Integral",
+        "Unidades Transformación Social"
+      ],
+      "value": "oapi_saipi_uts",
+      "title": "Unidades Transformación Social"
+    },
+    {
+      "path": [
+        "Secretaría de Bienestar Social",
+        "Oferta Atención Primera Infancia",
+        "Unidades Servicio Atención Integral",
+        "ICBF"
+      ],
+      "value": "oapi_usaii_icbf",
+      "title": "ICBF"
+    },
+    {
+      "path": [
+        "Secretaría de Bienestar Social",
+        "Oferta Atención Primera Infancia",
+        "Oferta Educativa Privada",
+        "Privados"
+      ],
+      "value": "oapi_oeppi_privados",
+      "title": "Privados"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Infraestructura cultural",
+        "Bibliotecas públicas"
+      ],
+      "value": "pbic_inc_bibliotecas",
+      "title": "Bibliotecas públicas"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Infraestructura cultural",
+        "Infraestructura Cultural General"
+      ],
+      "value": "pbic_inc_infraestructura_cultural_general",
+      "title": "Infraestructura Cultural General"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural inmaterial",
+        "Referentes manifestaciones culturales"
+      ],
+      "value": "pbic_pci_referentes_manifestaciones",
+      "title": "Referentes manifestaciones culturales"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural material",
+        "Estatuas, Monumentos y Fuentes"
+      ],
+      "value": "pbic_pcm_bmc_estatuas_monumentos",
+      "title": "Estatuas, Monumentos y Fuentes"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural material",
+        "Bienes Muebles de Interés Cultural"
+      ],
+      "value": "pbic_pcm_bmc_bienes_culturales_muebles",
+      "title": "Bienes Muebles de Interés Cultural"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural material",
+        "Bienes Inmuebles de Interés Cultural"
+      ],
+      "value": "pbic_pcm_bic_bienes_inmuebles",
+      "title": "Bienes Inmuebles de Interés Cultural"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural material",
+        "Zonas de influencia de los Bienes de Interés Cultural"
+      ],
+      "value": "pbic_pcm_bic_zonas_influencia",
+      "title": "Zonas de influencia de los Bienes de Interés Cultural"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Patrimonio, Bibliotecas e Infraestructura Cultural",
+        "Patrimonio cultural material",
+        "Bienes de Interés Cultural del Grupo Urbano"
+      ],
+      "value": "pbic_pcm_bic_grupo_urbano",
+      "title": "Bienes de Interés Cultural del Grupo Urbano"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Artes, Creación y Promoción Cultural",
+        "Fortalecimiento y Promoción Artística",
+        "Estímulos"
+      ],
+      "value": "acpc_fpa_estimulos",
+      "title": "Estímulos"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Artes, Creación y Promoción Cultural",
+        "Fortalecimiento y Promoción Artística",
+        "Formación Cultores"
+      ],
+      "value": "acpc_fpa_formacion_cultores",
+      "title": "Formación Cultores"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Artes, Creación y Promoción Cultural",
+        "Temporada de Festivales",
+        "Festivales"
+      ],
+      "value": "acpc_tdf_festivales",
+      "title": "Festivales"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Apoyo a la gestión",
+        "Caracterización agentes y organizaciones",
+        "Caracterización Agentes Distritos Creativos"
+      ],
+      "value": "uage_cao_agentes_dc",
+      "title": "Caracterización Agentes Distritos Creativos"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Apoyo a la gestión",
+        "Caracterización agentes y organizaciones",
+        "Caracterización Agentes Plan Decenal 2020"
+      ],
+      "value": "uage_cao_agentes_pd2020",
+      "title": "Caracterización Agentes Plan Decenal 2020"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Apoyo a la gestión",
+        "Caracterización agentes y organizaciones",
+        "Organizaciones"
+      ],
+      "value": "uage_cao_organizaciones",
+      "title": "Organizaciones"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Apoyo a la gestión",
+        "Transparencia, presupuesto y participación",
+        "Participación"
+      ],
+      "value": "uage_tpp_participacion",
+      "title": "Participación"
+    },
+    {
+      "path": [
+        "Secretaría de Cultura",
+        "Apoyo a la gestión",
+        "Transparencia, presupuesto y participación",
+        "Presupuesto"
+      ],
+      "value": "uage_tpp_presupuesto",
+      "title": "Presupuesto"
+    },
+    {
+      "path": [
+        "Secretaría del Deporte y la Recreación",
+        "Escenarios deportivos"
+      ],
+      "value": "Escenarios_deportivos",
+      "title": "Escenarios deportivos"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Económico",
+        "Servicios Productivos y Comercios Colaborativos",
+        "Sistemas Alimentarios",
+        "Mercados Campesinos y Plazas de Mercado"
+      ],
+      "value": "spcc_sal_mercados_campesinos_plazas",
+      "title": "Mercados Campesinos y Plazas de Mercado"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Promoción y Fortalecimiento de la Participación",
+        "Inspección, Vigilancia y Control para Organismos Comunales de 1er y 2do grado",
+        "Organismos de Acción Comunal"
+      ],
+      "value": "pfp_ivc_organismos_accion_comunal",
+      "title": "Organismos de Acción Comunal"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Promoción y Fortalecimiento de la Participación",
+        "Inspección, Vigilancia y Control para Organismos Comunales de 1er y 2do grado",
+        "Radios de Acción"
+      ],
+      "value": "pfp_ivc_radios_accion",
+      "title": "Radios de Acción"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Promoción y Fortalecimiento de la Participación",
+        "Promoción del Control Social",
+        "Proyectos de Inversión"
+      ],
+      "value": "pfp_pcs_proyectos_inversion",
+      "title": "Proyectos de Inversión"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Promoción y Fortalecimiento de la Participación",
+        "Promoción y Fortalecimiento de la Participación",
+        "Juntas Administradoras Locales"
+      ],
+      "value": "pfp_pfp_juntas_administradoras_locales",
+      "title": "Juntas Administradoras Locales"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Territorios de Inclusión y Oportunidades",
+        "Estrategia de Intervención Territorial",
+        "Atención Integral Individual"
+      ],
+      "value": "tios_eit_atencion_integral_individual",
+      "title": "Atención Integral Individual"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Territorios de Inclusión y Oportunidades",
+        "Territorios Priorizados para Intervención",
+        "Territorios Tios"
+      ],
+      "value": "tios_tpi_territorios_tios",
+      "title": "Territorios Tios"
+    },
+    {
+      "path": [
+        "Secretaría de Desarrollo Territorial y Participación Ciudadana",
+        "Centros de Administración Local Integrada",
+        "Servicios",
+        "Oficinas CALI"
+      ],
+      "value": "cali_serv_oficinas",
+      "title": "Oficinas CALI"
+    },
+    {
+      "path": [
+        "Secretaría de Educación",
+        "Sedes Educativas Oficiales"
+      ],
+      "value": "esf_establecimiento_educativo",
+      "title": "Sedes Educativas Oficiales"
+    },
+    {
+      "path": [
+        "Secretaría de Gestión del Riesgo de Emergencias y Desastres",
+        "Conocimiento del Riesgo",
+        "Verificación de Condición del Riesgo"
+      ],
+      "value": "gri_cri_visitas_verifica_condicion_riesgo",
+      "title": "Verificación de Condición del Riesgo"
+    },
+    {
+      "path": [
+        "Secretaría de Gestión del Riesgo de Emergencias y Desastres",
+        "Conocimiento del Riesgo",
+        "Amenaza por avenida torrencial"
+      ],
+      "value": "gri_cri_amenaza_avenida_torrencial_cvc",
+      "title": "Amenaza por avenida torrencial"
+    },
+    {
+      "path": [
+        "Secretaría de Gestión del Riesgo de Emergencias y Desastres",
+        "Conocimiento del Riesgo",
+        "Amenaza por inundación fluvial"
+      ],
+      "value": "gri_cri_amenaza_inundacion_fluvial_cvc",
+      "title": "Amenaza por inundación fluvial"
+    },
+    {
+      "path": [
+        "Secretaría de Gestión del Riesgo de Emergencias y Desastres",
+        "Reducción del Riesgo",
+        "Sector Plan Jarillón Río Cauca"
+      ],
+      "value": "gri_rri_sector_pjc",
+      "title": "Sector Plan Jarillón Río Cauca"
+    },
+    {
+      "path": [
+        "Secretaría de Infraestructura",
+        "Puentes",
+        "Puentes"
+      ],
+      "value": "Puentes",
+      "title": "Puentes"
+    },
+    {
+      "path": [
+        "Secretaría de Infraestructura",
+        "Puentes",
+        "Box culvert"
+      ],
+      "value": "Box_culvert",
+      "title": "Box culvert"
+    },
+    {
+      "path": [
+        "Secretaría de Movilidad",
+        "Servicios de movilidad",
+        "Cámaras de fotodetección"
+      ],
+      "value": "mt_sm_camaras_fotodeteccion",
+      "title": "Cámaras de fotodetección"
+    },
+    {
+      "path": [
+        "Secretaría de Movilidad",
+        "Señalización y demarcación vial",
+        "Señalización vertical"
+      ],
+      "value": "mt_sdv_inventario_senalizacion_vertical",
+      "title": "Señalización vertical"
+    },
+    {
+      "path": [
+        "Secretaría de Movilidad",
+        "Señalización y demarcación vial",
+        "Intersecciones semáforizadas"
+      ],
+      "value": "mt_sdv_intersecciones_semaforizadas",
+      "title": "Intersecciones semáforizadas"
+    },
+    {
+      "path": [
+        "Secretaría de Movilidad",
+        "Señalización y demarcación vial",
+        "Reductores de velocidad"
+      ],
+      "value": "mt_sdv_inventario_reductores_velocidad",
+      "title": "Reductores de velocidad"
+    },
+    {
+      "path": [
+        "Secretaría de Movilidad",
+        "Transporte terrestre",
+        "Red de Cicloinfraestructura"
+      ],
+      "value": "mt_tt_red_cicloinfraestructura",
+      "title": "Red de Cicloinfraestructura"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Modelo Red Prestación Servicios",
+        "IPS - Servicios"
+      ],
+      "value": "ads_ips_servicios",
+      "title": "IPS - Servicios"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Modelo Red Prestación Servicios",
+        "IPS - Capacidad Reps"
+      ],
+      "value": "ads_ips_capacidad_reps",
+      "title": "IPS - Capacidad Reps"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Modelo Red Prestación Servicios",
+        "EPS - Afiliados"
+      ],
+      "value": "ads_afiliados_eps",
+      "title": "EPS - Afiliados"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Modelo Red Prestación Servicios",
+        "EPS - Servicios"
+      ],
+      "value": "ads_ips_red_eps_servicios",
+      "title": "EPS - Servicios"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Actividad económica"
+      ],
+      "value": "APS_Viviendas_actividad_economica",
+      "title": "APS: Actividad económica"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Hacinamiento"
+      ],
+      "value": "APS_Viviendas_hacinamiento",
+      "title": "APS: Hacinamiento"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Cilindros de gas"
+      ],
+      "value": "APS_Viviendas_cilindros_gas",
+      "title": "APS: Cilindros de gas"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Condiciones de la vivienda"
+      ],
+      "value": "APS_Viviendas_condiciones_vivienda",
+      "title": "APS: Condiciones de la vivienda"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Condiciones del sanitario"
+      ],
+      "value": "APS_Viviendas_condiciones_sanitario",
+      "title": "APS: Condiciones del sanitario"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Residuos sólidos"
+      ],
+      "value": "APS_Viviendas_residuos_solidos",
+      "title": "APS: Residuos sólidos"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Servicios públicos"
+      ],
+      "value": "APS_Viviendas_servicios_publicos",
+      "title": "APS: Servicios públicos"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Humo en la vivienda"
+      ],
+      "value": "APS_Viviendas_humo_dentro_vivienda",
+      "title": "APS: Humo en la vivienda"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Animales domésticos"
+      ],
+      "value": "APS_Viviendas_animales_domesticos",
+      "title": "APS: Animales domésticos"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Vectores"
+      ],
+      "value": "APS_Viviendas_vectores",
+      "title": "APS: Vectores"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Indigenas"
+      ],
+      "value": "APS_Caracterizacion_indigenas",
+      "title": "APS: Indigenas"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Menores"
+      ],
+      "value": "APS_Menores",
+      "title": "APS: Menores"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Mujeres mayores"
+      ],
+      "value": "APS_Mayores_mujeres",
+      "title": "APS: Mujeres mayores"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Aseguramiento y Desarrollo Servicios",
+        "Atención Primaria Salud - APS",
+        "APS: Hombres mayores"
+      ],
+      "value": "APS_Mayores_hombres",
+      "title": "APS: Hombres mayores"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "ERA"
+      ],
+      "value": "ERA",
+      "title": "ERA"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "Asma"
+      ],
+      "value": "Asma",
+      "title": "Asma"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "EDA"
+      ],
+      "value": "EDA",
+      "title": "EDA"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "Dengue"
+      ],
+      "value": "Dengue",
+      "title": "Dengue"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "Chikungunya"
+      ],
+      "value": "Chikungunya",
+      "title": "Chikungunya"
+    },
+    {
+      "path": [
+        "Secretaría de Salud Pública",
+        "Sist. Vig. Centinela (hosp. niños 0-5)",
+        "Eventos",
+        "Zika"
+      ],
+      "value": "Zika",
+      "title": "Zika"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Solicitudes"
+      ],
+      "value": "ivc_cu_solicitudes",
+      "title": "Solicitudes"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visitas Control Antenas"
+      ],
+      "value": "ivc_cu_visitas_control_antenas",
+      "title": "Visitas Control Antenas"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visitas Control LIOEP"
+      ],
+      "value": "ivc_cu_visitas_control_lioep",
+      "title": "Visitas Control LIOEP"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visitas Control Ornato"
+      ],
+      "value": "ivc_cu_visitas_control_ornato",
+      "title": "Visitas Control Ornato"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visitas Control Posterior"
+      ],
+      "value": "ivc_cu_visitas_control_posterior",
+      "title": "Visitas Control Posterior"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visitas Control Preventivo"
+      ],
+      "value": "ivc_cu_visitas_control_preventivo",
+      "title": "Visitas Control Preventivo"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Inspección, Vigilancia y Control",
+        "Visita Control Transporte Vertical"
+      ],
+      "value": "ivc_cu_visitas_control_transporte_vertical",
+      "title": "Visita Control Transporte Vertical"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Homicidios"
+      ],
+      "value": "ps_os_homicidios",
+      "title": "Homicidios"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Comparendos"
+      ],
+      "value": "ps_os_comparendos",
+      "title": "Comparendos"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Comparendos acumulados - No. Armas"
+      ],
+      "value": "ps_os_comparendos_acumulados_armas",
+      "title": "Comparendos acumulados - No. Armas"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Comparendos acumulados - No. Desacato Autoridad"
+      ],
+      "value": "ps_os_comparendos_acumulados_desacato",
+      "title": "Comparendos acumulados - No. Desacato Autoridad"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Comparendos acumulados - No. Riñas"
+      ],
+      "value": "ps_os_comparendos_acumulados_rinas",
+      "title": "Comparendos acumulados - No. Riñas"
+    },
+    {
+      "path": [
+        "Secretaría de Seguridad y Justicia",
+        "Observatorio de Seguridad",
+        "Comparendos acumulados - No. Sustancias"
+      ],
+      "value": "ps_os_comparendos_acumulados_sustencias",
+      "title": "Comparendos acumulados - No. Sustancias"
+    },
+    {
+      "path": [
+        "Secretaría de Turismo",
+        "Inventario de Turismo",
+        "Puntos de Información Turística"
+      ],
+      "value": "it_puntos_informacion_turistica",
+      "title": "Puntos de Información Turística"
+    },
+    {
+      "path": [
+        "Secretaría de Turismo",
+        "Inventario de Turismo",
+        "Prestadores de Servicios Turísticos"
+      ],
+      "value": "it_prestadores_servicios_turisticos",
+      "title": "Prestadores de Servicios Turísticos"
+    },
+    {
+      "path": [
+        "Secretaría de Turismo",
+        "Inventario de Turismo",
+        "Recursos Turísticos"
+      ],
+      "value": "it_recursos_turisticos",
+      "title": "Recursos Turísticos"
+    },
+    {
+      "path": [
+        "Secretaría de Turismo",
+        "Inventario de Turismo",
+        "Señaléticas Turísticas"
+      ],
+      "value": "it_senaleticas_turisticas",
+      "title": "Señaléticas Turísticas"
+    },
+    {
+      "path": [
+        "Secretaría de Turismo",
+        "Inventario de Turismo",
+        "Zonas Turísticas"
+      ],
+      "value": "it_zonas_turisticas",
+      "title": "Zonas Turísticas"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Política Pública MIHábitat",
+        "Asentamientos Humanos de Desarrollo Incompleto - AHDI"
+      ],
+      "value": "pmih_asentamientos_humanos_desarollo_incompleto",
+      "title": "Asentamientos Humanos de Desarrollo Incompleto - AHDI"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Política Pública MIHábitat",
+        "Barrios precarios"
+      ],
+      "value": "pmih_barrios_precarios",
+      "title": "Barrios precarios"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Política Pública MIHábitat",
+        "Centros poblados precarios"
+      ],
+      "value": "pmih_centros_poblados_precarios",
+      "title": "Centros poblados precarios"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Predios Rurales",
+        "Áreas Sustraídas Reserva Forestal"
+      ],
+      "value": "pr_areas_sustraidas_rf",
+      "title": "Áreas Sustraídas Reserva Forestal"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Predios Rurales",
+        "Baldíos Adjudicados"
+      ],
+      "value": "pr_baldios_adjudicados",
+      "title": "Baldíos Adjudicados"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Programas de Vivienda",
+        "Predios Fiscales"
+      ],
+      "value": "pv_predios_fiscales",
+      "title": "Predios Fiscales"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Terrenos Ejidos",
+        "Ejidos Titulables"
+      ],
+      "value": "te_ejidos_titulables",
+      "title": "Ejidos Titulables"
+    },
+    {
+      "path": [
+        "Secretaría de Vivienda Social y Hábitat",
+        "Terrenos Ejidos",
+        "Predios Saneamiento"
+      ],
+      "value": "te_predios_saneamiento",
+      "title": "Predios Saneamiento"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Bocatomas"
+      ],
+      "value": "spu_acu_bocatoma",
+      "title": "Bocatomas"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Plantas agua potable - PTAP"
+      ],
+      "value": "spu_acu_ptap",
+      "title": "Plantas agua potable - PTAP"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Punto muestreo"
+      ],
+      "value": "spu_acu_pto_muestreo",
+      "title": "Punto muestreo"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Tanques"
+      ],
+      "value": "spu_acu_tanque",
+      "title": "Tanques"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Usuarios acueducto"
+      ],
+      "value": "spu_acu_usuario",
+      "title": "Usuarios acueducto"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Válvulas"
+      ],
+      "value": "spu_acu_valvula",
+      "title": "Válvulas"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Redes acueducto"
+      ],
+      "value": "spu_acu_red",
+      "title": "Redes acueducto"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Agua Potable",
+        "Áreas prestación servicios - APS"
+      ],
+      "value": "spu_acu_aps",
+      "title": "Áreas prestación servicios - APS"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Alcantarillado",
+        "Aliviadero"
+      ],
+      "value": "spu_alc_aliviadero",
+      "title": "Aliviadero"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Alcantarillado",
+        "Cámaras inspección"
+      ],
+      "value": "spu_alc_camara_inspeccion",
+      "title": "Cámaras inspección"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Alcantarillado",
+        "Planta tratamiento agua residual - PTAR"
+      ],
+      "value": "spu_alc_ptar",
+      "title": "Planta tratamiento agua residual - PTAR"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Alcantarillado",
+        "Usuarios alcantarillado"
+      ],
+      "value": "spu_alc_usuarios",
+      "title": "Usuarios alcantarillado"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Alcantarillado",
+        "Redes alcantarillado"
+      ],
+      "value": "spu_alc_redes",
+      "title": "Redes alcantarillado"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Aseo",
+        "Contenedores"
+      ],
+      "value": "ase_contenedores",
+      "title": "Contenedores"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Aseo",
+        "Lavado áreas públicas contrato"
+      ],
+      "value": "ase_lavado_areas_publicas_contrato",
+      "title": "Lavado áreas públicas contrato"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Aseo",
+        "Puntos arrojo clandestino"
+      ],
+      "value": "ase_puntos_arrojo_clandestino",
+      "title": "Puntos arrojo clandestino"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Aseo",
+        "Puntos críticos contrato"
+      ],
+      "value": "ase_puntos_criticos_contrato",
+      "title": "Puntos críticos contrato"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Aseo",
+        "Puntos impactados"
+      ],
+      "value": "ase_puntos_impactados_residuos",
+      "title": "Puntos impactados"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Post-clausura de Navarro",
+        "Planta de Tratamiento de Lixiviados"
+      ],
+      "value": "pcn_planta_tratamiento_lixiviados",
+      "title": "Planta de Tratamiento de Lixiviados"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Post-clausura de Navarro",
+        "Lagunas"
+      ],
+      "value": "pcn_lagunas_lixiviados",
+      "title": "Lagunas"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Post-clausura de Navarro",
+        "Cerros"
+      ],
+      "value": "pcn_cerros",
+      "title": "Cerros"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Post-clausura de Navarro",
+        "Antiguo Vertedero de Navarro"
+      ],
+      "value": "pcn_antiguo_vertedero_navarro",
+      "title": "Antiguo Vertedero de Navarro"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Gestión de TIC y Servicios Funerarios",
+        "Infraestructura de telecomunicaciones"
+      ],
+      "value": "gtf_infraestr_telco",
+      "title": "Infraestructura de telecomunicaciones"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Servicios Públicos",
+        "Gestión de TIC y Servicios Funerarios",
+        "Mimetizacion de torres de comunicacion"
+      ],
+      "value": "Mimetizacion_torres_comunicacion",
+      "title": "Mimetizacion de torres de comunicacion"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Gestión Bienes Serv.",
+        "Amoblamiento I"
+      ],
+      "value": "Amoblamiento_I",
+      "title": "Amoblamiento I"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Gestión Bienes Serv.",
+        "Amoblamiento II"
+      ],
+      "value": "Amoblamiento_II",
+      "title": "Amoblamiento II"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Gestión Bienes Serv.",
+        "Amoblamiento III"
+      ],
+      "value": "Amoblamiento_III",
+      "title": "Amoblamiento III"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Gestión Bienes Serv.",
+        "Construcciones"
+      ],
+      "value": "Construcciones_sibica",
+      "title": "Construcciones"
+    },
+    {
+      "path": [
+        "Unidad Adm. Esp. Gestión Bienes Serv.",
+        "Predios propiedad del Distrito"
+      ],
+      "value": "Predios_propiedad_del_Municipio",
+      "title": "Predios propiedad del Distrito"
+    },
+    {
+      "path": [
+        "Catastro",
+        "Separadores urbanos"
+      ],
+      "value": "Separadores_urbanos",
+      "title": "Separadores urbanos"
+    },
+    {
+      "path": [
+        "Catastro",
+        "Manzanas"
+      ],
+      "value": "Manzanas",
+      "title": "Manzanas"
+    },
+    {
+      "path": [
+        "Catastro",
+        "Manzanas catastrales"
+      ],
+      "value": "Manzanas_catastrales",
+      "title": "Manzanas catastrales"
+    },
+    {
+      "path": [
+        "Catastro",
+        "TerrenosPredio,Predios"
+      ],
+      "value": "Terrenos_catastrales",
+      "title": "TerrenosPredio,Predios"
+    },
+    {
+      "path": [
+        "Catastro",
+        "Anexos"
+      ],
+      "value": "Anexos_catastrales",
+      "title": "Anexos"
+    },
+    {
+      "path": [
+        "Catastro",
+        "Construcciones"
+      ],
+      "value": "Construcciones_catastrales",
+      "title": "Construcciones"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Terminales y Estaciones Operacionales"
+      ],
+      "value": "op_estaciones",
+      "title": "Terminales y Estaciones Operacionales"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Paradas por ruta"
+      ],
+      "value": "op_paradas_rutas",
+      "title": "Paradas por ruta"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Trazado rutas troncales"
+      ],
+      "value": "op_trazado_rutas_troncales",
+      "title": "Trazado rutas troncales"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Trazado rutas pretroncales"
+      ],
+      "value": "op_trazado_rutas_pretroncales",
+      "title": "Trazado rutas pretroncales"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Trazado rutas alimentadoras"
+      ],
+      "value": "op_trazado_rutas_alimentadoras",
+      "title": "Trazado rutas alimentadoras"
+    },
+    {
+      "path": [
+        "Sistema Integ. Transporte Masivo MIO",
+        "Trazado rutas expresas"
+      ],
+      "value": "op_trazado_rutas_expresas",
+      "title": "Trazado rutas expresas"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Planes Parciales Ciudad Paraiso"
+      ],
+      "value": "Planes_Parciales_Ciudad_Paraiso",
+      "title": "Planes Parciales Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Alturas Edificaciones Ciudad Paraiso"
+      ],
+      "value": "Alturas_Edificaciones_Ciudad_Paraiso",
+      "title": "Alturas Edificaciones Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Predios Demolidos Ciudad Paraiso"
+      ],
+      "value": "Predios_Demolidos_Ciudad_Paraiso",
+      "title": "Predios Demolidos Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Usos Suelo Ciudad Paraiso"
+      ],
+      "value": "Usos_Suelo_Ciudad_Paraiso",
+      "title": "Usos Suelo Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Bodegas Reciclaje Ciudad Paraiso"
+      ],
+      "value": "Bodegas_Reciclaje_Ciudad_Paraiso",
+      "title": "Bodegas Reciclaje Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Empresa de Desarrollo y Renovación Urbana",
+        "Inquilinatos Ciudad Paraiso"
+      ],
+      "value": "Inquilinatos_Ciudad_Paraiso",
+      "title": "Inquilinatos Ciudad Paraiso"
+    },
+    {
+      "path": [
+        "Licencias de espacio público",
+        "Licencias de espacio público activas"
+      ],
+      "value": "Licencias_espacio_publico_activas",
+      "title": "Licencias de espacio público activas"
+    },
+    {
+      "path": [
+        "Licencias de espacio público",
+        "Licencias de espacio público vencidas"
+      ],
+      "value": "Licencias_espacio_publico_vencidas",
+      "title": "Licencias de espacio público vencidas"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación urbana",
+        "Área censal"
+      ],
+      "value": "MGN_urbano_area_censal",
+      "title": "Área censal"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación urbana",
+        "Sector urbano"
+      ],
+      "value": "MGN_urbano_sector",
+      "title": "Sector urbano"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación urbana",
+        "Sección urbana"
+      ],
+      "value": "MGN_urbano_seccion",
+      "title": "Sección urbana"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación urbana",
+        "Manzana censal"
+      ],
+      "value": "MGN_urbano_manzana",
+      "title": "Manzana censal"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación rural",
+        "Sector rural"
+      ],
+      "value": "MGN_rural_sector",
+      "title": "Sector rural"
+    },
+    {
+      "path": [
+        "Marco Geoestadístico Nacional",
+        "Clasificación rural",
+        "Sección rural"
+      ],
+      "value": "MGN_rural_seccion",
+      "title": "Sección rural"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Personas por hogar según barrio 2016"
+      ],
+      "value": "Personas_por_hogar_segun_barrio",
+      "title": "Personas por hogar según barrio 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Distribución pobreza extrema (%) 2016"
+      ],
+      "value": "Distribucion_pobreza_extrema",
+      "title": "Distribución pobreza extrema (%) 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Distribución población con discapacidad (%) 2016"
+      ],
+      "value": "Distribucion_poblacion_discapacidad",
+      "title": "Distribución población con discapacidad (%) 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Tasa asistencia escolar 6-10 años 2016"
+      ],
+      "value": "Tasa_asistencia_escolar_6_10",
+      "title": "Tasa asistencia escolar 6-10 años 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Tasa asistencia escolar 11-14 años 2016"
+      ],
+      "value": "Tasa_asistencia_escolar_11_14",
+      "title": "Tasa asistencia escolar 11-14 años 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Tasa asistencia escolar 15-16 años 2016"
+      ],
+      "value": "Tasa_asistencia_escolar_15_16",
+      "title": "Tasa asistencia escolar 15-16 años 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Distribución hogares en hacinamiento crítico (%) 2016"
+      ],
+      "value": "Distribucion_hogares_hacinamiento_critico",
+      "title": "Distribución hogares en hacinamiento crítico (%) 2016"
+    },
+    {
+      "path": [
+        "Plan Estadístico Territorial",
+        "Población y tenencia de vivienda 2016"
+      ],
+      "value": "Poblacion_tenencia_vivienda",
+      "title": "Población y tenencia de vivienda 2016"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por barrio",
+        "Densidad poblacion por barrio 2005"
+      ],
+      "value": "Densidad_poblacion_barrio_2005",
+      "title": "Densidad poblacion por barrio 2005"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por barrio",
+        "Densidad poblacion por barrio 2010"
+      ],
+      "value": "Densidad_poblacion_barrio_2010",
+      "title": "Densidad poblacion por barrio 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por barrio",
+        "Densidad poblacion por barrio 2015"
+      ],
+      "value": "Densidad_poblacion_barrio_2015",
+      "title": "Densidad poblacion por barrio 2015"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2005"
+      ],
+      "value": "Densidad_poblacion_comuna_2005",
+      "title": "Densidad poblacion por comuna 2005"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2010"
+      ],
+      "value": "Densidad_poblacion_comuna_2010",
+      "title": "Densidad poblacion por comuna 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2015"
+      ],
+      "value": "Densidad_poblacion_comuna_2015",
+      "title": "Densidad poblacion por comuna 2015"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2020"
+      ],
+      "value": "Densidad_poblacion_comuna_2020",
+      "title": "Densidad poblacion por comuna 2020"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2021"
+      ],
+      "value": "Densidad_poblacion_comuna_2021",
+      "title": "Densidad poblacion por comuna 2021"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2022"
+      ],
+      "value": "Densidad_poblacion_comuna_2022",
+      "title": "Densidad poblacion por comuna 2022"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por comuna",
+        "Densidad poblacion por comuna 2023"
+      ],
+      "value": "Densidad_poblacion_comuna_2023",
+      "title": "Densidad poblacion por comuna 2023"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por correg.",
+        "Densidad poblacion por correg. 2005"
+      ],
+      "value": "Densidad_poblacion_corregimiento_2005",
+      "title": "Densidad poblacion por correg. 2005"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por correg.",
+        "Densidad poblacion por correg. 2010"
+      ],
+      "value": "Densidad_poblacion_corregimiento_2010",
+      "title": "Densidad poblacion por correg. 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad población por correg.",
+        "Densidad poblacion por correg. 2015"
+      ],
+      "value": "Densidad_poblacion_corregimiento_2015",
+      "title": "Densidad poblacion por correg. 2015"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por barrio 2005"
+      ],
+      "value": "Densidad_vivienda_barrio_2005",
+      "title": "Densidad vivienda por barrio 2005"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2005"
+      ],
+      "value": "Densidad_vivienda_comuna_2005",
+      "title": "Densidad vivienda por comuna 2005"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2010"
+      ],
+      "value": "Densidad_vivienda_comuna_2010",
+      "title": "Densidad vivienda por comuna 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2015"
+      ],
+      "value": "Densidad_vivienda_comuna_2015",
+      "title": "Densidad vivienda por comuna 2015"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2020"
+      ],
+      "value": "Densidad_vivienda_comuna_2020",
+      "title": "Densidad vivienda por comuna 2020"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2021"
+      ],
+      "value": "Densidad_vivienda_comuna_2021",
+      "title": "Densidad vivienda por comuna 2021"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2022"
+      ],
+      "value": "Densidad_vivienda_comuna_2022",
+      "title": "Densidad vivienda por comuna 2022"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Densidad vivienda",
+        "Densidad vivienda por comuna 2023"
+      ],
+      "value": "Densidad_vivienda_comuna_2023",
+      "title": "Densidad vivienda por comuna 2023"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Consumo energía y agua",
+        "Consumo energia residencial 2011"
+      ],
+      "value": "Consumo_energia_residencial_2011",
+      "title": "Consumo energia residencial 2011"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Consumo energía y agua",
+        "Consumo agua residencial 2011"
+      ],
+      "value": "Consumo_agua_residencial_2011",
+      "title": "Consumo agua residencial 2011"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos 2009"
+      ],
+      "value": "Total_Nacimientos_2009",
+      "title": "Total nacimientos 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos 2010"
+      ],
+      "value": "Total_Nacimientos_2010",
+      "title": "Total nacimientos 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos femeninos 2009"
+      ],
+      "value": "Total_nacimientos_femeninos_2009",
+      "title": "Total nacimientos femeninos 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos femeninos 2010"
+      ],
+      "value": "Total_nacimientos_femeninos_2010",
+      "title": "Total nacimientos femeninos 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos masculinos 2009"
+      ],
+      "value": "Total_nacimientos_masculinos_2009",
+      "title": "Total nacimientos masculinos 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Nacimientos",
+        "Total nacimientos masculinos 2010"
+      ],
+      "value": "Total_nacimientos_masculinos_2010",
+      "title": "Total nacimientos masculinos 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total en 2009"
+      ],
+      "value": "Mortalidad_total_en_2009",
+      "title": "Mortalidad total en 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total en 2010"
+      ],
+      "value": "Mortalidad_total_en_2010",
+      "title": "Mortalidad total en 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total fetal 2009"
+      ],
+      "value": "Mortalidad_total_fetal_2009",
+      "title": "Mortalidad total fetal 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total fetal 2010"
+      ],
+      "value": "Mortalidad_total_fetal_2010",
+      "title": "Mortalidad total fetal 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total no fetal 2009"
+      ],
+      "value": "Mortalidad_total_no_fetal_2009",
+      "title": "Mortalidad total no fetal 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad total no fetal 2010"
+      ],
+      "value": "Mortalidad_total_no_fetal_2010",
+      "title": "Mortalidad total no fetal 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad no fetal masculina 2009"
+      ],
+      "value": "Mortalidad_no_fetal_masculina_2009",
+      "title": "Mortalidad no fetal masculina 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad no fetal masculina 2010"
+      ],
+      "value": "Mortalidad_no_fetal_masculina_2010",
+      "title": "Mortalidad no fetal masculina 2010"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad no fetal femenina 2009"
+      ],
+      "value": "Mortalidad_no_fetal_femenina_2009",
+      "title": "Mortalidad no fetal femenina 2009"
+    },
+    {
+      "path": [
+        "Cali en Cifras",
+        "Mortalidad",
+        "Mortalidad no fetal femenina 2010"
+      ],
+      "value": "Mortalidad_no_fetal_femenina_2010",
+      "title": "Mortalidad no fetal femenina 2010"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Bahia utilizada por el MIO"
+      ],
+      "value": "Bahia_utilizada_mio",
+      "title": "Bahia utilizada por el MIO"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Pistas de estacionamiento de taxi"
+      ],
+      "value": "Pistas_estacionamiento_taxi",
+      "title": "Pistas de estacionamiento de taxi"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Zonas de carga y descarga"
+      ],
+      "value": "Zonas_carga_descarga",
+      "title": "Zonas de carga y descarga"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Bahias de estacionamiento"
+      ],
+      "value": "Bahias_estacionamiento",
+      "title": "Bahias de estacionamiento"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Tipo de pavimento"
+      ],
+      "value": "Tipo_pavimento",
+      "title": "Tipo de pavimento"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Estado de la superficie"
+      ],
+      "value": "Estado_superficie",
+      "title": "Estado de la superficie"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Distribucion de numero de carriles en via arteria principal"
+      ],
+      "value": "Distribucion_no_carriles_via_arteria_principal",
+      "title": "Distribucion de numero de carriles en via arteria principal"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Distribucion de numero de carriles en via arteria secundaria"
+      ],
+      "value": "Distribucion_no_carriles_via_arteria_secundaria",
+      "title": "Distribucion de numero de carriles en via arteria secundaria"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Distribucion de numero de carriles en via arteria colectora"
+      ],
+      "value": "Distribucion_no_carriles_via_arteria_colectora",
+      "title": "Distribucion de numero de carriles en via arteria colectora"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Infraestructura vial",
+        "Secciones viales"
+      ],
+      "value": "Secciones_viales",
+      "title": "Secciones viales"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Volumen vehicular (mixto) hora pico manana"
+      ],
+      "value": "Volumen_vehicular_mixto_hpm",
+      "title": "Volumen vehicular (mixto) hora pico manana"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Volumen vehicular (mixto) hora pico medio dia"
+      ],
+      "value": "Volumen_vehicular_mixto_hpmd",
+      "title": "Volumen vehicular (mixto) hora pico medio dia"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Volumen vehicular (mixto) hora pico tarde"
+      ],
+      "value": "Volumen_vehicular_mixto_hpt",
+      "title": "Volumen vehicular (mixto) hora pico tarde"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Velocidad promedio mixto hora pico manana"
+      ],
+      "value": "Velocidad_promedio_mixto_hpm",
+      "title": "Velocidad promedio mixto hora pico manana"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Velocidad promedio mixto hora pico medio dia"
+      ],
+      "value": "Velocidad_promedio_mixto_hpmd",
+      "title": "Velocidad promedio mixto hora pico medio dia"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Velocidad promedio mixto hora pico tarde"
+      ],
+      "value": "Velocidad_promedio_mixto_hpt",
+      "title": "Velocidad promedio mixto hora pico tarde"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Nivel servicio hora pico manana"
+      ],
+      "value": "Nivel_servicio_hpm",
+      "title": "Nivel servicio hora pico manana"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Nivel servicio hora pico medio dia"
+      ],
+      "value": "Nivel_servicio_hpmd",
+      "title": "Nivel servicio hora pico medio dia"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Nivel servicio hora pico tarde"
+      ],
+      "value": "Nivel_servicio_hpt",
+      "title": "Nivel servicio hora pico tarde"
+    },
+    {
+      "path": [
+        "Análisis movilidad motorizada 2015",
+        "Comportamiento vial",
+        "Zonificacion trafico (% volumenes mixtos por periodos de 3 horas)"
+      ],
+      "value": "Zonificacion_trafico",
+      "title": "Zonificacion trafico (% volumenes mixtos por periodos de 3 horas)"
+    },
+    {
+      "path": [
+        "Red de Control Geodésico",
+        "Vértices geodésicos"
+      ],
+      "value": "pdt_rcg_vertices_geodesicos",
+      "title": "Vértices geodésicos"
+    },
+    {
+      "path": [
+        "Microzonificación sísmica",
+        "Susceptible a corrimiento lateral"
+      ],
+      "value": "Susceptible_corrimiento_lateral",
+      "title": "Susceptible a corrimiento lateral"
+    },
+    {
+      "path": [
+        "Microzonificación sísmica",
+        "Susceptible a licuacion"
+      ],
+      "value": "Susceptible_licuacion",
+      "title": "Susceptible a licuacion"
+    },
+    {
+      "path": [
+        "Microzonificación sísmica",
+        "Microzonificacion sismica"
+      ],
+      "value": "Microzonificacion_sismica",
+      "title": "Microzonificacion sismica"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "AV Circunvalar entre KR 70 y 83 2019"
+      ],
+      "value": "Imagen_aerea_av_circunvalar_2019",
+      "title": "AV Circunvalar entre KR 70 y 83 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Canal Cauquita 2019"
+      ],
+      "value": "Imagen_aerea_canal_cauquita_2019",
+      "title": "Canal Cauquita 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Canal Figueroa 2019"
+      ],
+      "value": "Imagen_aerea_canal_figueroa_2019",
+      "title": "Canal Figueroa 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Cerro de Cristo Rey 2021"
+      ],
+      "value": "Imagen_aerea_cerro_cristo_rey_2021",
+      "title": "Cerro de Cristo Rey 2021"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Ecoparque Bataclán 2019"
+      ],
+      "value": "Imagen_aerea_ecoparque_bataclan_2019",
+      "title": "Ecoparque Bataclán 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "El Hormiguero (cabecera) 2022"
+      ],
+      "value": "Imagen_aerea_el_hormiguero_2022",
+      "title": "El Hormiguero (cabecera) 2022"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Felidia (cabecera) 2019"
+      ],
+      "value": "Imagen_aerea_felidia_2019",
+      "title": "Felidia (cabecera) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Hacienda El Marañón 2023"
+      ],
+      "value": "Imagen_aerea_hacienda_el_maranon_2023",
+      "title": "Hacienda El Marañón 2023"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "La Castilla (Los Limones) 2019"
+      ],
+      "value": "Imagen_aerea_la_castilla_los_limones_2019",
+      "title": "La Castilla (Los Limones) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "La Paz (cabecera) 2019"
+      ],
+      "value": "Imagen_aerea_la_paz_2018",
+      "title": "La Paz (cabecera) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Los Andes (Brisas de Los Cristales y Mónaco) 2025"
+      ],
+      "value": "Imagen_aerea_los_andes_brisas_cristales_monaco_2025",
+      "title": "Los Andes (Brisas de Los Cristales y Mónaco) 2025"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Montebello (cabecera) 2019"
+      ],
+      "value": "Imagen_aerea_montebello_2019",
+      "title": "Montebello (cabecera) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Pance (cabecera) 2019"
+      ],
+      "value": "Imagen_aerea_pance_2019",
+      "title": "Pance (cabecera) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Pance (La Viga) 2019"
+      ],
+      "value": "Imagen_aerea_pance_la_viga_2019",
+      "title": "Pance (La Viga) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Pance (La Voragine) 2021"
+      ],
+      "value": "Imagen_aerea_pance_la_voragine_2021",
+      "title": "Pance (La Voragine) 2021"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Pance (Ecoparque Salud) 2020"
+      ],
+      "value": "Imagen_aerea_pance_ecoparque_salud_2020",
+      "title": "Pance (Ecoparque Salud) 2020"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Pichindé (cabecera) 2022"
+      ],
+      "value": "Imagen_aerea_pichinde_2022",
+      "title": "Pichindé (cabecera) 2022"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Villacarmelo (cabecera) 2019"
+      ],
+      "value": "Imagen_aerea_villacarmelo_2019",
+      "title": "Villacarmelo (cabecera) 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Alameda - El Cedro 2020"
+      ],
+      "value": "Imagen_aerea_sector_alameda_el_cedro_2020",
+      "title": "Sector Alameda - El Cedro 2020"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Alto Jordan - El Jordan 2021"
+      ],
+      "value": "Imagen_aerea_sectores_alto_jordan_el_jordan_2021",
+      "title": "Sector Alto Jordan - El Jordan 2021"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Belén - Siloé 2021"
+      ],
+      "value": "Imagen_aerea_sector_belen_siloe_2021",
+      "title": "Sector Belén - Siloé 2021"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector El Lido 2020"
+      ],
+      "value": "Imagen_aerea_sector_el_lido_2020",
+      "title": "Sector El Lido 2020"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Hospital I.D. Cancino 2019"
+      ],
+      "value": "Imagen_aerea_sector_hospital_cancino_2019",
+      "title": "Sector Hospital I.D. Cancino 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Santa Elena 2020"
+      ],
+      "value": "Imagen_aerea_sector_santa_elena_2020",
+      "title": "Sector Santa Elena 2020"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Santa Cristóbal - Las Acacias 2022"
+      ],
+      "value": "Imagen_aerea_sector_san_cristobal_las_acacias_2022",
+      "title": "Sector Santa Cristóbal - Las Acacias 2022"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector San Fernando Nuevo 2020"
+      ],
+      "value": "Imagen_aerea_sector_san_fernando_nuevo_2020",
+      "title": "Sector San Fernando Nuevo 2020"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Sector Urb. Calimio - Petecuy II 2021"
+      ],
+      "value": "Imagen_aerea_sector_urb_calimio_petecuy_2021",
+      "title": "Sector Urb. Calimio - Petecuy II 2021"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Suelo de Expansión 2024"
+      ],
+      "value": "Imagen_aerea_suelo_expansion_2024",
+      "title": "Suelo de Expansión 2024"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Plan parcial Andalucía 2018"
+      ],
+      "value": "Imagen_aerea_pp_andalucia_2018",
+      "title": "Plan parcial Andalucía 2018"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Plan parcial Ciudad Meléndez 2019"
+      ],
+      "value": "Imagen_aerea_pp_ciudad_melendez_2019",
+      "title": "Plan parcial Ciudad Meléndez 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DAP",
+        "Plan parcial Las Vegas 2019"
+      ],
+      "value": "Imagen_aerea_pp_las_vegas_lili_2019",
+      "title": "Plan parcial Las Vegas 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Unidad Dep. Panamericana"
+      ],
+      "value": "imagen_rpas_barrio_champagnat_ud_panamericana",
+      "title": "Unidad Dep. Panamericana"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Polideportivo barrio El Diamante"
+      ],
+      "value": "imagen_rpas_barrio_el_diamante_polideportivo",
+      "title": "Polideportivo barrio El Diamante"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Polideportivo barrio El Vallado"
+      ],
+      "value": "imagen_rpas_barrio_el_vallado_polideportivo",
+      "title": "Polideportivo barrio El Vallado"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque barrio La Flora"
+      ],
+      "value": "imagen_rpas_barrio_la_flora_parque",
+      "title": "Parque barrio La Flora"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque barrio Los Alcázares"
+      ],
+      "value": "imagen_rpas_barrio_los_alcazares_parque",
+      "title": "Parque barrio Los Alcázares"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque barrio Mariano Ramos"
+      ],
+      "value": "imagen_rpas_barrio_mariano_ramos_parque",
+      "title": "Parque barrio Mariano Ramos"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque barrio Obrero"
+      ],
+      "value": "imagen_rpas_barrio_obrero_parque",
+      "title": "Parque barrio Obrero"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque y biblioteca Daniel Guillard"
+      ],
+      "value": "imagen_rpas_barrio_omar_torrijos_parque_biblioteca",
+      "title": "Parque y biblioteca Daniel Guillard"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Polideportivo barrio R. Balcázar"
+      ],
+      "value": "imagen_rpas_barrio_ricardo_balcazar_polideportivo",
+      "title": "Polideportivo barrio R. Balcázar"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque barrio Urb. Colseguros"
+      ],
+      "value": "imagen_rpas_barrio_urb_colseguros_parque",
+      "title": "Parque barrio Urb. Colseguros"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "CAM, Paseo Bolívar y Bulevard Río"
+      ],
+      "value": "imagen_rpas_cam_paseo_bolivar_bulervard_rio",
+      "title": "CAM, Paseo Bolívar y Bulevard Río"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Cancha cabecera correg. La Elvira"
+      ],
+      "value": "imagen_rpas_correg_la_elvira_cabecera_cancha",
+      "title": "Cancha cabecera correg. La Elvira"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Cancha cabec. correg. La Leonera"
+      ],
+      "value": "imagen_rpas_correg_la_leonera_cabecera_cancha",
+      "title": "Cancha cabec. correg. La Leonera"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Cancha cabec. correg. Los Andes"
+      ],
+      "value": "imagen_rpas_correg_los_andes_cabecera_cancha",
+      "title": "Cancha cabec. correg. Los Andes"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Cancha cabec. correg. Pichindé"
+      ],
+      "value": "imagen_rpas_correg_pichinde_cabecera_cancha",
+      "title": "Cancha cabec. correg. Pichindé"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Centro Cultura sector El Pondaje"
+      ],
+      "value": "imagen_rpas_sector_el_pondaje_centro_cultural",
+      "title": "Centro Cultura sector El Pondaje"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos DATIC",
+        "Parque urbanización El Ingenio"
+      ],
+      "value": "imagen_rpas_urb_el_ingenio_parque",
+      "title": "Parque urbanización El Ingenio"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos UAESP",
+        "Cascajal (centro poblado) y Flamenco (sector) 2024"
+      ],
+      "value": "imagen_rpas_cabecera_cascajal_flamenco_2024",
+      "title": "Cascajal (centro poblado) y Flamenco (sector) 2024"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos UAESP",
+        "La Buitrera (cabecera) 2024"
+      ],
+      "value": "imagen_rpas_cabecera_la_buitrera_2024",
+      "title": "La Buitrera (cabecera) 2024"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos UAESP",
+        "La Leonera (cabecera) 2024"
+      ],
+      "value": "imagen_rpas_cabecera_la_leonera_2024",
+      "title": "La Leonera (cabecera) 2024"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Ortomosaicos UAESP",
+        "La Vorágine (cabecera) 2024"
+      ],
+      "value": "imagen_rpas_cabecera_la_voragine_2024",
+      "title": "La Vorágine (cabecera) 2024"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Localización imágenes aéreas"
+      ],
+      "value": "imagen_rpas_localizacion",
+      "title": "Localización imágenes aéreas"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea 2022 Esc 1:1000 y 1:5000"
+      ],
+      "value": "Imagen_Aerea_Completa_2022",
+      "title": "Imagen Aérea 2022 Esc 1:1000 y 1:5000"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea 2010 Esc 1:1000"
+      ],
+      "value": "Imagen_Aerea_2010_Esc_1_1000",
+      "title": "Imagen Aérea 2010 Esc 1:1000"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea 2010 Esc 1:5000"
+      ],
+      "value": "Imagen_Aerea_2010_Esc_1_5000",
+      "title": "Imagen Aérea 2010 Esc 1:5000"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea Comuna 22 - 2019"
+      ],
+      "value": "Imagen_Aerea_Comuna22_2019",
+      "title": "Imagen Aérea Comuna 22 - 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea borde perímetro urbano 2019"
+      ],
+      "value": "Imagen_Aerea_Borde_Perimetro_Urbano_2019",
+      "title": "Imagen Aérea borde perímetro urbano 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Aéreas",
+        "Imagen Aérea Suelo Rural 2019"
+      ],
+      "value": "Imagen_Aerea_Suelo_Rural_2019",
+      "title": "Imagen Aérea Suelo Rural 2019"
+    },
+    {
+      "path": [
+        "Imágenes",
+        "Satélites",
+        "Imagen Satelite Ladera 2013"
+      ],
+      "value": "Imagen_Satelite_Ladera_2013",
+      "title": "Imagen Satelite Ladera 2013"
+    },
+    {
+      "path": [
+        "Otras capas",
+        "Instituciones educativas",
+        "Instituciones educativas privadas"
+      ],
+      "value": "Instituciones_educativas_privadas",
+      "title": "Instituciones educativas privadas"
+    },
+    {
+      "path": [
+        "Otras capas",
+        "Instituciones educativas",
+        "Instituciones de educacion superior"
+      ],
+      "value": "Instituciones_educacion_superior",
+      "title": "Instituciones de educacion superior"
+    },
+    {
+      "path": [
+        "Perímetros urbanos anteriores",
+        "Perimetro urbano anno 2000"
+      ],
+      "value": "Perimetro_urbano_2000",
+      "title": "Perimetro urbano anno 2000"
+    },
+    {
+      "path": [
+        "Perímetros urbanos anteriores",
+        "Perimetro urbano anno 1991"
+      ],
+      "value": "Perimetro_urbano_1991",
+      "title": "Perimetro urbano anno 1991"
+    },
+    {
+      "path": [
+        "Perímetros urbanos anteriores",
+        "Perimetro urbano anno 1980"
+      ],
+      "value": "Perimetro_urbano_1980",
+      "title": "Perimetro urbano anno 1980"
+    },
+    {
+      "path": [
+        "Perímetros urbanos anteriores",
+        "Perimetro urbano anno 1962"
+      ],
+      "value": "Perimetro_urbano_1962",
+      "title": "Perimetro urbano anno 1962"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Cuadricula de coordenadas"
+      ],
+      "value": "grilla_coordenadas",
+      "title": "Cuadricula de coordenadas"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Sitios de interes"
+      ],
+      "value": "Sitios_interes",
+      "title": "Sitios de interes"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Sitios de interes turistico"
+      ],
+      "value": "Sitios_interes_turistico",
+      "title": "Sitios de interes turistico"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Sedes comunales"
+      ],
+      "value": "Sedes_comunales",
+      "title": "Sedes comunales"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Perímetro Distrital"
+      ],
+      "value": "pdt_dpa_perimetro_municipal",
+      "title": "Perímetro Distrital"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Perímetro del suelo de expansión"
+      ],
+      "value": "pdt_dpa_suelo_exp_urb",
+      "title": "Perímetro del suelo de expansión"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Comunas"
+      ],
+      "value": "pdt_dpa_comunas",
+      "title": "Comunas"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Barrios y sectores"
+      ],
+      "value": "pdt_dpa_barrios_sectores",
+      "title": "Barrios y sectores"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Sectores del suelo de expansión"
+      ],
+      "value": "pdt_dpa_sectores_suelo_exp_urb",
+      "title": "Sectores del suelo de expansión"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Corregimientos"
+      ],
+      "value": "pdt_dpa_corregimientos",
+      "title": "Corregimientos"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Veredas"
+      ],
+      "value": "pdt_dpa_veredas",
+      "title": "Veredas"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Clasificación del suelo"
+      ],
+      "value": "pdt_dpa_clasificacion_suelo",
+      "title": "Clasificación del suelo"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Cuencas hidrograficas"
+      ],
+      "value": "Cuencas_hidrograficas",
+      "title": "Cuencas hidrograficas"
+    },
+    {
+      "path": [
+        "Cartografía base",
+        "Modelo de elevacion digital (m.s.n.m.)"
+      ],
+      "value": "Modelo_relieve_alturas",
+      "title": "Modelo de elevacion digital (m.s.n.m.)"
+    },
+    {
+      "path": [
+        "Cartografía de fondo",
+        "Municipios vecinos"
+      ],
+      "value": "Municipios_vecinos",
+      "title": "Municipios vecinos"
+    },
+    {
+      "path": [
+        "Cartografía de fondo",
+        "Clasificación del suelo fondo"
+      ],
+      "value": "Clasificacion_suelo_fondo",
+      "title": "Clasificación del suelo fondo"
+    },
+    {
+      "path": [
+        "Cartografía de fondo",
+        "Manzanas fondo"
+      ],
+      "value": "Manzanas_fondo",
+      "title": "Manzanas fondo"
+    }
+  ]
+}

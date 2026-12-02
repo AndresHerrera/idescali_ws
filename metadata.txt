@@ -1,0 +1,21 @@
+[general]
+name=Servicios WMS y WFS - IDES Cali
+qgisMinimumVersion=3.0
+description=Catálogo agrupado de servicios WMS y WFS de la Infraestructura de Datos Espaciales de Santiago de Cali (IDESC)
+description_en=Grouped WMS and WFS catalog from the Spatial Data Infrastructure of Santiago de Cali (IDESC)
+version=0.3
+author=Andres Herrera
+email=fandresherrera@hotmail.com
+about=Plugin de QGIS para acceder a los servicios WMS y WFS de la IDESC y consultar la información normativa y cartográfica de Santiago de Cali. Ante dudas, imprecisiones o para conceptos y documentos oficiales, use y cite el Acuerdo 0373 de 2014, su cartografía oficial y sus anexos. Más información: idesc@cali.gov.co — https://idesc.cali.gov.co/
+about_en=QGIS plugin for accessing IDESC WMS and WFS services and consulting Santiago de Cali's regulatory and cartographic information. If there are doubts, inaccuracies, or when issuing official opinions or documents, use and cite Agreement 0373 of 2014, its official cartography and its annexes. More information: idesc@cali.gov.co — https://idesc.cali.gov.co/
+tracker=https://github.com/AndresHerrera/idescali_ws/issues
+repository=https://github.com/AndresHerrera/idescali_ws
+hasProcessingProvider=no
+tags=python,wms,wfs,idesc,cali,spatial data infrastructure
+tags_en=python,wms,wfs,idesc,cali,spatial data infrastructure
+homepage=https://github.com/AndresHerrera/idescali_ws
+category=Web
+icon=icon.png
+experimental=False
+deprecated=False
+server=False

@@ -1,0 +1,19 @@
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Paquete generado para plugins.qgis.org
+idescali_ws.zip
+build/
+dist/
+
+# Traducciones compiladas
+i18n/*.qm
+
+# Entornos y archivos locales
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

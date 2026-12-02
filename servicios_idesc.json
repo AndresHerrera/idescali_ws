@@ -1,0 +1,16 @@
+{
+  "wms": [
+    "https://ws-idesc.cali.gov.co/geoserver/wms?service=WMS&version=1.1.0",
+    "http://ws-idesc.cali.gov.co/geoserver/wms?service=WMS&version=1.1.0"
+  ],
+  "wfs": [
+    "https://ws-idesc.cali.gov.co/geoserver/wfs",
+    "http://ws-idesc.cali.gov.co/geoserver/wfs"
+  ],
+  "tree_url": [
+    "https://idesc.cali.gov.co/app/visorLiDAR/datos/arbol-geovisor.json"
+  ],
+  "catalog_url": [
+    "https://idesc.cali.gov.co/app/visorLiDAR/datos/catalogo-idesc.json"
+  ]
+}
