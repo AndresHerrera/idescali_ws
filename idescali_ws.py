@@ -857,17 +857,18 @@ class IDESCaliWebServices:
 
     def _uri_param(self, source, key):
         source = source or ''
+        value = ''
         try:
             uri = QgsDataSourceUri()
             uri.setEncodedUri(source)
-            value = uri.param(key)
-            if value:
-                return value
-        except Exception:
-            pass
+            value = uri.param(key) or ''
+        except (TypeError, ValueError, AttributeError):
+            value = ''
+        if value:
+            return value
         try:
             return QgsDataSourceUri(source).param(key) or ''
-        except Exception:
+        except (TypeError, ValueError, AttributeError):
             return ''
 
     def _project_service_names(self):
