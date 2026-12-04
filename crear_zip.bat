@@ -36,6 +36,13 @@ if errorlevel 1 (
   )
 )
 
+python -c "p='resources.py'; t=open(p,encoding='utf-8').read(); t=t.replace('from PyQt5 import QtCore','from qgis.PyQt import QtCore'); open(p,'w',encoding='utf-8',newline='\n').write(t)"
+findstr /C:"from PyQt5" resources.py >nul
+if not errorlevel 1 (
+  echo resources.py todavia importa PyQt5.
+  exit /b 1
+)
+
 if not exist resources.py (
   echo Falta resources.py. Instale QGIS y vuelva a ejecutar este archivo.
   exit /b 1
