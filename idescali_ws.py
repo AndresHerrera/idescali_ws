@@ -46,14 +46,16 @@ from .endpoints import (
     config_path, load_endpoints, save_endpoints
 )
 from .endpoints_dialog import EndpointsDialog
-from .resources import *
+from . import resources
+
+resources.qInitResources()
 from .idescaliws_dialog import IDESCaliWebServicesDialog
 import os.path
 from owslib.wms import WebMapService
 from owslib.wmts import WebMapTileService
 
-ROLE_NAME = Qt.UserRole
-ROLE_GROUP = Qt.UserRole + 1
+ROLE_NAME = Qt.ItemDataRole.UserRole
+ROLE_GROUP = Qt.ItemDataRole.UserRole + 1
 
 
 class IDESCaliWebServices:
@@ -140,6 +142,8 @@ class IDESCaliWebServices:
                 "Se agregaron las capas WMS.": "WMS layers were added.",
                 "Se agregaron las capas WFS. Use la tabla de atributos para consultar los datos.":
                     "WFS layers were added. Use the attribute table to query the data.",
+                "Ya estaban en el proyecto: ": "Already in the project: ",
+                "Estas capas ya están en el proyecto: ": "These layers are already in the project: ",
                 "No selecciono ninguna capa para cargar": "No layer selected to load",
                 "Seleccione al menos una capa.": "Select at least one layer.",
                 "Seleccione una capa o un grupo para localizar.": "Select a layer or a group to locate.",
@@ -297,7 +301,7 @@ class IDESCaliWebServices:
         self.dlg.wfs_only_check.blockSignals(False)
         self.fill_tree(self.generatedService.web_map_service.contents)
         self.dlg.show()
-        self.dlg.exec_()
+        self.dlg.exec()
 
     def run_0(self):
         self.loadServiceList(Service.IDESCaliDataset.value)
@@ -413,7 +417,7 @@ class IDESCaliWebServices:
         dialog.save_button.clicked.connect(lambda: self._save_endpoints_from(dialog))
         dialog.reset_button.clicked.connect(lambda: self._restore_endpoint_defaults(dialog))
         dialog.cancel_button.clicked.connect(dialog.reject)
-        dialog.exec_()
+        dialog.exec()
         if self.generatedService is None and self.dlg.isVisible():
             self._reload_open_catalog()
 
@@ -466,7 +470,7 @@ class IDESCaliWebServices:
         self.iFace.messageBar().pushMessage(
             self.tr("Mensaje:"),
             self.tr("Endpoints guardados. El catálogo se actualizó."),
-            level=Qgis.Success,
+            level=Qgis.MessageLevel.Success,
             duration=5
         )
 
@@ -492,10 +496,10 @@ class IDESCaliWebServices:
         tree = self.dlg.tree_widget
         header = tree.header()
         header.setStretchLastSection(False)
-        header.setSectionResizeMode(0, QHeaderView.Stretch)
-        header.setSectionResizeMode(1, QHeaderView.ResizeToContents)
-        header.setSectionResizeMode(2, QHeaderView.ResizeToContents)
-        tree.setTextElideMode(Qt.ElideRight)
+        header.setSectionResizeMode(0, QHeaderView.ResizeMode.Stretch)
+        header.setSectionResizeMode(1, QHeaderView.ResizeMode.ResizeToContents)
+        header.setSectionResizeMode(2, QHeaderView.ResizeMode.ResizeToContents)
+        tree.setTextElideMode(Qt.TextElideMode.ElideRight)
 
     def _has_wfs(self, name):
         if name in self.wfs_names:
@@ -595,8 +599,8 @@ class IDESCaliWebServices:
                 if key not in nodes:
                     node = QTreeWidgetItem(parent, [part, '', ''])
                     node.setData(0, ROLE_GROUP, part)
-                    node.setFlags(node.flags() | Qt.ItemIsUserCheckable | Qt.ItemIsEnabled | Qt.ItemIsSelectable)
-                    node.setCheckState(0, Qt.Unchecked)
+                    node.setFlags(node.flags() | Qt.ItemFlag.ItemIsUserCheckable | Qt.ItemFlag.ItemIsEnabled | Qt.ItemFlag.ItemIsSelectable)
+                    node.setCheckState(0, Qt.CheckState.Unchecked)
                     font = node.font(0)
                     font.setBold(True)
                     node.setFont(0, font)
@@ -608,8 +612,8 @@ class IDESCaliWebServices:
             wfs_text = 'WFS' if details.get('wfs') else ''
             leaf = QTreeWidgetItem(parent, [placement.label, placement.name, wfs_text])
             leaf.setData(0, ROLE_NAME, placement.name)
-            leaf.setFlags(leaf.flags() | Qt.ItemIsUserCheckable | Qt.ItemIsEnabled | Qt.ItemIsSelectable)
-            leaf.setCheckState(0, Qt.Unchecked)
+            leaf.setFlags(leaf.flags() | Qt.ItemFlag.ItemIsUserCheckable | Qt.ItemFlag.ItemIsEnabled | Qt.ItemFlag.ItemIsSelectable)
+            leaf.setCheckState(0, Qt.CheckState.Unchecked)
             tip_parts = [details.get('abstract') or placement.label]
             if details.get('wfs'):
                 tip_parts.append(self.tr("\nWFS: datos vectoriales disponibles").strip())
@@ -717,7 +721,7 @@ class IDESCaliWebServices:
         self.dlg.label_conteo.setText(text)
 
     def _checked_leaves(self):
-        return [item for item in self._iter_leaves() if item.checkState(0) == Qt.Checked]
+        return [item for item in self._iter_leaves() if item.checkState(0) == Qt.CheckState.Checked]
 
     def _set_branch_check(self, item, state):
         for index in range(item.childCount()):
@@ -729,12 +733,12 @@ class IDESCaliWebServices:
     def _sync_parent(self, item):
         while item is not None:
             states = [item.child(index).checkState(0) for index in range(item.childCount())]
-            if states and all(state == Qt.Checked for state in states):
-                item.setCheckState(0, Qt.Checked)
-            elif not states or all(state == Qt.Unchecked for state in states):
-                item.setCheckState(0, Qt.Unchecked)
+            if states and all(state == Qt.CheckState.Checked for state in states):
+                item.setCheckState(0, Qt.CheckState.Checked)
+            elif not states or all(state == Qt.CheckState.Unchecked for state in states):
+                item.setCheckState(0, Qt.CheckState.Unchecked)
             else:
-                item.setCheckState(0, Qt.PartiallyChecked)
+                item.setCheckState(0, Qt.CheckState.PartiallyChecked)
             item = item.parent()
 
     def _on_item_changed(self, item, column):
@@ -745,8 +749,8 @@ class IDESCaliWebServices:
         try:
             state = item.checkState(0)
             if item.childCount():
-                if state == Qt.PartiallyChecked:
-                    state = Qt.Checked
+                if state == Qt.CheckState.PartiallyChecked:
+                    state = Qt.CheckState.Checked
                     item.setCheckState(0, state)
                 self._set_branch_check(item, state)
             self._sync_parent(item.parent())
@@ -764,7 +768,7 @@ class IDESCaliWebServices:
         tree.blockSignals(True)
         try:
             for item in self._iter_items():
-                item.setCheckState(0, Qt.Unchecked)
+                item.setCheckState(0, Qt.CheckState.Unchecked)
         finally:
             tree.blockSignals(False)
         self.dlg.layer_name_box.clear()
@@ -808,7 +812,7 @@ class IDESCaliWebServices:
         self.iFace.messageBar().pushMessage(
             self.tr("Mensaje:"),
             self.tr("Extensión localizada en el mapa."),
-            level=Qgis.Success,
+            level=Qgis.MessageLevel.Success,
             duration=3
         )
 
@@ -850,6 +854,68 @@ class IDESCaliWebServices:
 
     def _checked_layer_names(self):
         return [item.data(0, ROLE_NAME) for item in self._checked_leaves()]
+
+    def _uri_param(self, source, key):
+        source = source or ''
+        try:
+            uri = QgsDataSourceUri()
+            uri.setEncodedUri(source)
+            value = uri.param(key)
+            if value:
+                return value
+        except Exception:
+            pass
+        try:
+            return QgsDataSourceUri(source).param(key) or ''
+        except Exception:
+            return ''
+
+    def _project_service_names(self):
+        found = {'wms': set(), 'wfs': set()}
+        for layer in QgsProject.instance().mapLayers().values():
+            marker = layer.customProperty('idesc_layer_key', '') or ''
+            if isinstance(marker, str) and ':' in marker:
+                kind, technical = marker.split(':', 1)
+                if kind in found and technical:
+                    found[kind].add(technical)
+            provider = (layer.providerType() or '').lower()
+            source = layer.source() or ''
+            if provider == 'wms':
+                for technical in self._uri_param(source, 'layers').split(','):
+                    technical = technical.strip()
+                    if technical:
+                        found['wms'].add(technical)
+            elif provider == 'wfs':
+                technical = self._uri_param(source, 'typename').strip()
+                if technical:
+                    found['wfs'].add(technical)
+        return found
+
+    def _preview_labels(self, labels):
+        preview = ', '.join(labels[:8])
+        if len(labels) > 8:
+            preview += '…'
+        return preview
+
+    def _finish_load(self, added, skipped, success_message):
+        if added or skipped:
+            self.clearSelectedLayers()
+        if added:
+            text = self.tr(success_message)
+            if skipped:
+                text += ' ' + self.tr("Ya estaban en el proyecto: ") + self._preview_labels(skipped)
+            self.iFace.messageBar().pushMessage(
+                self.tr("Mensaje:"),
+                text,
+                level=Qgis.MessageLevel.Success,
+                duration=5
+            )
+            return
+        if skipped:
+            QMessageBox.information(
+                self.dlg, self.tr("Mensaje:"),
+                self.tr("Estas capas ya están en el proyecto: ") + self._preview_labels(skipped)
+            )
 
     def _ensure_groups(self, parts):
         node = QgsProject.instance().layerTreeRoot()
@@ -898,11 +964,16 @@ class IDESCaliWebServices:
         self.bar.show()
         QCoreApplication.processEvents()
         added = 0
+        skipped = []
+        present = self._project_service_names()
         try:
             for name in names:
                 details = self.layer_details.get(name, {})
-                url = self._wms_data_source(name, details.get('crs') or [])
                 label = details.get('label') or name
+                if name in present['wms']:
+                    skipped.append(label)
+                    continue
+                url = self._wms_data_source(name, details.get('crs') or [])
                 layer = QgsRasterLayer(url, label, 'wms')
                 if not layer.isValid():
                     QMessageBox.information(
@@ -913,17 +984,13 @@ class IDESCaliWebServices:
                 abstract = details.get('abstract') or ''
                 if abstract and hasattr(layer, 'setAbstract'):
                     layer.setAbstract(abstract)
+                layer.setCustomProperty('idesc_layer_key', 'wms:' + name)
                 self._place_layer(layer, details.get('parts') or [])
+                present['wms'].add(name)
                 added += 1
         finally:
             self.bar.close()
-        if added:
-            self.iFace.messageBar().pushMessage(
-                self.tr("Mensaje:"),
-                self.tr("Se agregaron las capas WMS."),
-                level=Qgis.Success,
-                duration=4
-            )
+        self._finish_load(added, skipped, "Se agregaron las capas WMS.")
 
     def _wfs_uri(self, type_name, crs):
         uri = QgsDataSourceUri()
@@ -969,14 +1036,20 @@ class IDESCaliWebServices:
         self.bar.show()
         QCoreApplication.processEvents()
         added = 0
+        skipped = []
+        present = self._project_service_names()
         try:
             for name in available:
                 details = self.layer_details.get(name, {})
                 label = details.get('label') or name
+                technical = self._wfs_typename(name)
+                if name in present['wfs'] or technical in present['wfs']:
+                    skipped.append(label)
+                    continue
                 layer = None
                 for crs in self._candidate_crs(details.get('crs') or []):
                     candidate = QgsVectorLayer(
-                        self._wfs_uri(self._wfs_typename(name), crs),
+                        self._wfs_uri(technical, crs),
                         label + ' (WFS)',
                         'WFS'
                     )
@@ -992,17 +1065,17 @@ class IDESCaliWebServices:
                 abstract = details.get('abstract') or ''
                 if abstract and hasattr(layer, 'setAbstract'):
                     layer.setAbstract(abstract)
+                layer.setCustomProperty('idesc_layer_key', 'wfs:' + technical)
                 self._place_layer(layer, details.get('parts') or [])
+                present['wfs'].add(technical)
+                present['wfs'].add(name)
                 added += 1
         finally:
             self.bar.close()
-        if added:
-            self.iFace.messageBar().pushMessage(
-                self.tr("Mensaje:"),
-                self.tr("Se agregaron las capas WFS. Use la tabla de atributos para consultar los datos."),
-                level=Qgis.Success,
-                duration=5
-            )
+        self._finish_load(
+            added, skipped,
+            "Se agregaron las capas WFS. Use la tabla de atributos para consultar los datos."
+        )
 
 
 class WebMapServiceClass:

@@ -1,6 +1,6 @@
 [general]
 name=Servicios WMS y WFS - IDES Cali
-qgisMinimumVersion=3.0
+qgisMinimumVersion=3.34
 description=Catálogo agrupado de servicios WMS y WFS de la Infraestructura de Datos Espaciales de Santiago de Cali (IDESC).
 description_en=Grouped WMS and WFS catalog from the Spatial Data Infrastructure of Santiago de Cali (IDESC).
 version=0.3

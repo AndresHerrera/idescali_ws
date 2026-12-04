@@ -1,0 +1,28 @@
+CHANGELOG
+Servicios WMS y WFS - IDES Cali
+
+0.3 — 2026-12-03
+Requiere QGIS 3.34 o superior.
+
+- Catálogo agrupado de capas WMS y WFS de la IDESC, con búsqueda, filtro por grupo y filtro de capas que publican WFS.
+- Localizar la extensión de una capa o de un grupo en el mapa.
+- Agregar la capa como imagen WMS o, cuando existe, como datos vectoriales WFS.
+- No volver a agregar una capa WMS o WFS que ya está en el proyecto. Quitar la capa del mapa permite cargarla de nuevo.
+- Vaciar el campo «Capa(s) seleccionadas» y desmarcar la selección después de agregar, o cuando todas las capas elegidas ya estaban cargadas.
+- Configurar los endpoints WMS, WFS, árbol de capas y catálogo. Las direcciones se guardan en servicios_idesc.json y se prueban en orden. Si el árbol o el catálogo no responden, se usa la copia incluida en data/.
+- Interfaz en español e inglés, según el idioma de QGIS.
+- Aviso de uso: citar el Acuerdo 0373 de 2014, su cartografía oficial y sus anexos.
+- Compatibilidad con Qt6 y QGIS 4: enumeraciones con ámbito, diálogos con exec() e importación de recursos desde qgis.PyQt.
+
+0.3 — 2026-12-03
+Requires QGIS 3.34 or later.
+
+- Grouped IDESC WMS and WFS layer catalog, with search, group filter and a filter for layers that publish WFS.
+- Locate the extent of a layer or a group on the map.
+- Add the layer as a WMS image or, when available, as WFS vector data.
+- Do not add a WMS or WFS layer that is already in the project. Removing the layer from the map allows it to be loaded again.
+- Clear the "Selected layer(s)" field and uncheck the selection after adding, or when every chosen layer was already loaded.
+- Configure the WMS, WFS, layer-tree and catalog endpoints. Addresses are stored in servicios_idesc.json and tried in order. If the tree or the catalog does not respond, the copy shipped in data/ is used.
+- Spanish and English interface, following the QGIS language.
+- Usage notice: cite Agreement 0373 of 2014, its official cartography and its annexes.
+- Qt6 and QGIS 4 compatibility: scoped enums, dialogs using exec(), and resource imports from qgis.PyQt.
